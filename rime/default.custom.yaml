@@ -4,3 +4,31 @@ patch:
   ascii_composer/switch_key/Shift_L: noop
   ascii_composer/switch_key/Shift_R: noop
   menu/page_size: 8
+  # rime-ice pages up on minus whenever there is a menu; only do it after paging down, so "free-tier" keeps its dash
+  key_binder/bindings:
+    - { when: composing, accept: Shift+Tab, send: Shift+Left }
+    - { when: composing, accept: Tab, send: Shift+Right }
+    - { when: composing, accept: Alt+Left, send: Shift+Left }
+    - { when: composing, accept: Alt+Right, send: Shift+Right }
+    - { when: paging, accept: minus, send: Page_Up }
+    - { when: has_menu, accept: equal, send: Page_Down }
+    - { when: always, toggle: ascii_punct, accept: Control+Shift+3 }
+    - { when: always, toggle: ascii_punct, accept: Control+Shift+numbersign }
+    - { when: always, toggle: traditionalization, accept: Control+Shift+4 }
+    - { when: always, toggle: traditionalization, accept: Control+Shift+dollar }
+    - { when: composing, accept: KP_0, send: 0 }
+    - { when: composing, accept: KP_1, send: 1 }
+    - { when: composing, accept: KP_2, send: 2 }
+    - { when: composing, accept: KP_3, send: 3 }
+    - { when: composing, accept: KP_4, send: 4 }
+    - { when: composing, accept: KP_5, send: 5 }
+    - { when: composing, accept: KP_6, send: 6 }
+    - { when: composing, accept: KP_7, send: 7 }
+    - { when: composing, accept: KP_8, send: 8 }
+    - { when: composing, accept: KP_9, send: 9 }
+    - { when: composing, accept: KP_Decimal, send: period }
+    - { when: composing, accept: KP_Multiply, send: asterisk }
+    - { when: composing, accept: KP_Add, send: plus }
+    - { when: composing, accept: KP_Subtract, send: minus }
+    - { when: composing, accept: KP_Divide, send: slash }
+    - { when: composing, accept: KP_Enter, send: Return }

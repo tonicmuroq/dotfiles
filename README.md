@@ -120,6 +120,6 @@ Keys (`<leader>` is `\`):
 ## Rime (Squirrel)
 
 - `make rime` clones [rime-ice](https://github.com/iDvel/rime-ice) into `rime/rime-ice/` (gitignored), symlinks its files and the `rime/*.custom.yaml` patches into `~/Library/Rime`, points the Rime sync dir at `rime/sync/`, and redeploys Squirrel.
-- The patches: rime-ice as the only schema, 8 candidates per page, Shift does not switch to English, ASCII punctuation in Chinese mode (`{` `}` give 「」), first-letter and `zh/ch/sh` abbreviations, `Shift+BackSpace` deletes a learned candidate, and a macOS-style light/dark candidate panel.
+- The patches: rime-ice as the only schema, 8 candidates per page, Shift does not switch to English, ASCII punctuation in Chinese mode (`{` `}` give 「」), first-letter and `zh/ch/sh` abbreviations, `Shift+BackSpace` deletes a learned candidate, `-` pages up only after `=` has paged down, otherwise it stays in the input (`free-tier` + Return types `free-tier`), and a macOS-style light/dark candidate panel.
 - To update rime-ice: `git -C rime/rime-ice pull && make rime`.
 - User dictionary sync: `make rime-sync` merges every `rime/sync/*/rime_ice.userdb.txt` into the local dictionary, then exports the local one to `rime/sync/<installation_id>/`. Commit that file. Each machine has its own `installation_id` (in `~/Library/Rime/installation.yaml`), so machines never overwrite each other; the merge keeps the higher count of every word.

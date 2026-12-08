@@ -10,6 +10,7 @@ patch:
     - lua_translator@*number_translator
     - lua_translator@*calc_translator
     - lua_translator@*force_gc
+  speller/alphabet: "zyxwvutsrqponmlkjihgfedcbaZYXWVUTSRQPONMLKJIHGFEDCBA`-"
   speller/algebra:
     - erase/^hm$/
     - erase/^m$/
