@@ -1,0 +1,238 @@
+# Rime user dictionary
+#@/db_name	rime_ice
+#@/db_type	userdb
+#@/rime_version	1.16.0
+#@/tick	487
+#@/user_id	b3eb6e04-f5c8-4719-aaae-182004ab5657
+a 	啊	c=6 d=2.63094 t=487
+an zhao 	按照	c=1 d=0.66365 t=487
+ao 	傲	c=1 d=0.606531 t=487
+ao 	嗷	c=2 d=1.2664 t=487
+ba 	吧	c=11 d=6.60755 t=487
+ba 	把	c=13 d=4.11582 t=487
+bang wo 	帮我	c=2 d=0.65377 t=487
+ben di 	本地	c=1 d=0.429557 t=487
+bi ru 	比如	c=1 d=0.529935 t=487
+bing bu shi 	并不是	c=1 d=0.548812 t=487
+bu dui 	不对	c=1 d=0.460704 t=487
+bu hui 	不会	c=1 d=0.273898 t=487
+bu hui tai da 	不会太大	c=1 d=0.860708 t=487
+bu shi 	不是	c=3 d=1.91831 t=487
+bu tai xing 	不太行	c=1 d=0.522046 t=487
+bu xing 	不行	c=1 d=0.412714 t=487
+bu zhi dao 	不知道	c=1 d=0.324652 t=487
+chong xin 	重新	c=1 d=0.694197 t=487
+chu lai 	出来	c=1 d=0.543351 t=487
+chuang jian 	创建	c=1 d=0.718924 t=487
+ci ku 	词库	c=4 d=3.40374 t=487
+ci pin 	词频	c=2 d=1.25744 t=487
+ci yu 	词语	c=1 d=0.398519 t=487
+da 	打	c=1 d=0.499074 t=487
+da ba 	大把	c=1 d=0.562705 t=487
+da kai 	打开	c=1 d=1 t=3
+dan shi 	但是	c=3 d=1.09396 t=487
+dao 	到	c=1 d=0.353455 t=487
+de 	的	c=36 d=12.68 t=487
+dei 	得	c=1 d=0.398519 t=487
+di yi ge 	第一个	c=2 d=1.29229 t=487
+diao 	掉	c=1 d=0.279431 t=487
+ding qi 	定期	c=1 d=0.960789 t=487
+dou 	都	c=5 d=2.85394 t=487
+dou shi 	都是	c=2 d=1.16757 t=487
+dui 	对	c=1 d=0.332871 t=487
+dui ba 	对吧	c=1 d=0.404542 t=487
+dui yi 	对以	c=0 d=0.0410656 t=487
+dui yi gong neng 	对以功能	c=1 d=0.412714 t=487
+dui ying 	对应	c=1 d=0.414783 t=487
+dui zhe 	对着	c=1 d=0.298197 t=487
+ei 	欸	c=1 d=0.524663 t=487
+ei 	诶	c=3 d=1.33977 t=487
+fa 	法	c=1 d=0.289384 t=487
+fang shi 	方式	c=1 d=0.677057 t=487
+fen xiang 	分享	c=2 d=1.12515 t=487
+fu gai 	覆盖	c=1 d=0.278037 t=487
+fu hao lian jie 	符号链接	c=1 d=0.722527 t=487
+gai 	改	c=1 d=0.704688 t=487
+gai 	该	c=2 d=0.821207 t=487
+gai cheng 	改成	c=3 d=0.942873 t=487
+gai hui qu 	改回去	c=1 d=0.390628 t=487
+gao bu ding 	搞不定	c=1 d=0.418952 t=487
+gao liang 	高亮	c=1 d=0.683861 t=487
+ge 	个	c=4 d=1.98489 t=487
+ge ren 	个人	c=1 d=0.767206 t=487
+gei 	给	c=3 d=1.57788 t=487
+geng xin 	更新	c=1 d=0.687289 t=487
+gong neng 	功能	c=0 d=0.0410656 t=487
+gong zi 	工资	c=1 d=0.798516 t=487
+guan xi 	关系	c=1 d=0.597501 t=487
+ha ha 	哈哈	c=1 d=0.559898 t=487
+ha ha ha ha 	哈哈哈哈	c=1 d=0.416862 t=487
+hai 	还	c=2 d=0.941765 t=487
+hai shi 	还是	c=2 d=1.21152 t=487
+hai you 	还有	c=1 d=0.460704 t=487
+hao 	好	c=1 d=0.529935 t=487
+hao xiang 	好像	c=2 d=0.895943 t=487
+he 	和	c=2 d=0.833166 t=487
+he he 	呵呵	c=1 d=0.557106 t=487
+hen duo ci 	很多次	c=1 d=0.970446 t=487
+hou xuan ci 	候选词	c=1 d=0.357007 t=487
+hou xuan xiang 	候选项	c=1 d=0.479505 t=487
+hua 	话	c=4 d=2.58869 t=487
+huang shu lang 	黄鼠狼	c=0 d=0.032628 t=487
+huang shu lang de 	黄鼠狼的	c=1 d=0.327915 t=487
+hui 	会	c=1 d=0.467666 t=487
+hun shu 	混输	c=1 d=0.514274 t=487
+ji qi 	机器	c=1 d=0.268474 t=487
+ji qi 	极其	c=1 d=0.265803 t=487
+jia ru 	加入	c=1 d=0.680451 t=487
+jia shang le 	加上了	c=1 d=0.980199 t=487
+jian ju 	间距	c=1 d=0.697676 t=487
+jiang jie 	讲解	c=1 d=0.579842 t=487
+jiang zi 	酱紫	c=1 d=0.609571 t=487
+jiao gei 	交给	c=1 d=0.427415 t=487
+jin cheng 	进程	c=1 d=0.444858 t=487
+jin tian 	今天	c=1 d=0.918512 t=487
+jiu 	就	c=6 d=2.7997 t=487
+jiu shi 	就是	c=2 d=0.770041 t=487
+ju li 	距离	c=1 d=0.810584 t=487
+jue de 	觉得	c=3 d=1.3186 t=487
+kai 	开	c=1 d=0.367879 t=487
+kan kan 	看看	c=2 d=1.38589 t=487
+kan qi lai bu xiang 	看起来不像	c=1 d=0.477114 t=487
+kao lv 	考虑	c=1 d=0.909373 t=487
+ke neng 	可能	c=1 d=0.790571 t=487
+ke yi 	可以	c=11 d=6.6611 t=487
+kuai jie jian 	快捷键	c=1 d=0.453845 t=487
+kuang kuang 	框框	c=1 d=0.382893 t=487
+la 	啦	c=1 d=0.733447 t=487
+lai 	来	c=1 d=0.83527 t=487
+lai de 	来的	c=1 d=0.404542 t=487
+lan se 	蓝色	c=2 d=1.54218 t=487
+le 	了	c=12 d=4.64189 t=487
+li mian 	里面	c=1 d=0.666977 t=487
+ling wai 	另外	c=2 d=0.740818 t=487
+liu ge yue 	六个月	c=2 d=1.66663 t=487
+ma 	吗	c=11 d=3.60133 t=487
+mei you 	没有	c=2 d=0.923116 t=487
+mo ren 	默认	c=1 d=0.496585 t=487
+mo xing 	模型	c=1 d=0.431711 t=487
+na 	那	c=3 d=2.39047 t=487
+na ge 	那个	c=1 d=0.380983 t=487
+na ke yi 	那可以	c=1 d=0.481909 t=487
+na li 	哪里	c=2 d=0.848022 t=487
+na li 	那里	c=1 d=0.400517 t=487
+na xie 	那些	c=1 d=0.737123 t=487
+na ye 	那也	c=1 d=0.615697 t=487
+nan 	难	c=1 d=1 t=2
+ne 	呢	c=3 d=2.48498 t=487
+ni 	你	c=10 d=3.68287 t=487
+ni men 	你们	c=2 d=0.969276 t=487
+o 	哦	c=4 d=1.1867 t=487
+pao 	跑	c=2 d=0.536955 t=487
+pao qi lai 	跑起来	c=1 d=0.433874 t=487
+pei zhi 	配置	c=1 d=0.66034 t=487
+qi guai 	奇怪	c=1 d=0.394554 t=487
+qi ta 	其他	c=1 d=0.440432 t=487
+qian 	前	c=1 d=0.729789 t=487
+qian 	钱	c=2 d=1.57658 t=487
+qian se 	浅色	c=1 d=0.438235 t=487
+qie huan 	切换	c=1 d=0.433874 t=487
+qiu qiu 	求求	c=1 d=0.442639 t=487
+qu 	去	c=4 d=1.56355 t=487
+qu diao 	去掉	c=1 d=0.364219 t=487
+que shi 	确实	c=1 d=0.66365 t=487
+ran hou 	然后	c=1 d=0.683861 t=487
+rang 	让	c=1 d=0.628135 t=487
+re re 	热热	c=1 d=0.927743 t=487
+rong zi 	融资	c=1 d=0.814647 t=487
+ru guo 	如果	c=1 d=0.802519 t=487
+sha 	啥	c=2 d=0.735989 t=487
+shao 	烧	c=1 d=0.843665 t=487
+shao qian 	烧钱	c=1 d=0.869358 t=487
+shen me 	什么	c=3 d=1.23277 t=487
+sheng cheng 	生成	c=1 d=0.470011 t=487
+sheng yu 	剩余	c=1 d=0.831104 t=487
+shi 	是	c=13 d=3.95019 t=487
+shi bu shi 	是不是	c=4 d=1.84234 t=487
+shi qing 	事情	c=1 d=0.261846 t=487
+shou 	手	c=1 d=0.250324 t=487
+shu ru 	输入	c=5 d=1.65275 t=487
+shu xu guan 	鼠须管	c=8 d=2.42956 t=487
+shuo 	说	c=5 d=1.72371 t=487
+si kao 	思考	c=1 d=0.759572 t=487
+sou 	搜	c=3 d=1.58998 t=487
+suan 	算	c=4 d=1.85294 t=487
+suo yi 	所以	c=1 d=0.951229 t=487
+ta 	他	c=1 d=0.408608 t=487
+ta shi 	他是	c=0 d=0.0802519 t=487
+ta shi shuo 	他是说	c=1 d=0.806541 t=487
+tai chang 	太长	c=1 d=0.349938 t=487
+tai da 	太大	c=2 d=1.75639 t=487
+tiao zheng 	调整	c=1 d=0.472367 t=487
+tong bu 	同步	c=1 d=0.839457 t=487
+wa 	哇	c=1 d=0.852144 t=487
+wai bian kuang 	外边框	c=1 d=0.343009 t=487
+wai guan 	外观	c=1 d=0.677057 t=487
+wai kuang 	外框	c=1 d=0.690734 t=487
+wei shen me 	为什么	c=1 d=0.895834 t=487
+wen ti 	问题	c=1 d=0.465334 t=487
+wo 	我	c=20 d=8.21758 t=487
+wo kao 	我靠	c=1 d=0.565525 t=487
+wo men 	我们	c=1 d=0.362402 t=487
+wo zhi dao 	我知道	c=1 d=0.615697 t=487
+wu fa 	无法	c=1 d=0.927743 t=487
+wu song 	雾凇	c=1 d=0.585669 t=487
+xi xi xi 	嘻嘻嘻	c=1 d=0.379083 t=487
+xian zai 	现在	c=3 d=1.16428 t=487
+xiang 	想	c=1 d=0.579842 t=487
+xiao si wo le 	笑死我了	c=1 d=0.316637 t=487
+xing ba 	行吧	c=1 d=0.980199 t=487
+xu ei xia 	许欸下	c=-1 d=0.390628 t=487
+xu yuan 	许愿	c=1 d=0.299692 t=487
+xu yuan ji 	许愿机	c=1 d=0.29671 t=487
+xue xi le 	学习了	c=1 d=0.315058 t=487
+ya 	呀	c=1 d=0.319819 t=487
+yan shen 	延伸	c=1 d=0.348192 t=487
+yang zi 	样子	c=2 d=0.694817 t=487
+yao 	要	c=1 d=0.514274 t=487
+yao bu 	要不	c=1 d=0.360595 t=487
+ye 	也	c=3 d=1.4127 t=487
+yi ci 	一次	c=1 d=0.697676 t=487
+yi ge 	一个	c=2 d=0.850146 t=487
+yi si 	意思	c=1 d=0.509156 t=487
+yi xia 	一下	c=2 d=0.685068 t=487
+yi xie 	一些	c=1 d=0.463013 t=487
+yi yang 	一样	c=1 d=0.313486 t=487
+ying gai 	应该	c=6 d=3.46566 t=487
+yong 	用	c=7 d=2.9411 t=487
+you 	又	c=1 d=0.955997 t=487
+you 	有	c=5 d=1.73457 t=487
+you dian xiang 	有点像	c=1 d=0.331211 t=487
+you mei you 	有没有	c=1 d=0.543351 t=487
+yuan jiao 	圆角	c=2 d=0.710771 t=487
+yuan lai 	原来	c=1 d=0.591555 t=487
+yuan lai shi 	原来是	c=1 d=0.603506 t=487
+yuan sheng 	原生	c=1 d=0.436049 t=487
+zai 	在	c=2 d=1.50934 t=487
+zen me yang 	怎么样	c=2 d=1.63743 t=487
+zhao 	找	c=1 d=0.50409 t=487
+zhe ge 	这个	c=11 d=4.4204 t=487
+zhe liang ge 	这两个	c=1 d=0.283654 t=487
+zhe me 	这么	c=1 d=1 t=1
+zhe wan yi er 	这玩意儿	c=1 d=0.588605 t=487
+zhe yang 	这样	c=3 d=2.53402 t=487
+zhe zhong 	这种	c=2 d=0.643369 t=487
+zhen de 	真的	c=1 d=0.329559 t=487
+zhen de shi 	真的是	c=1 d=0.29523 t=487
+zheng ge 	整个	c=1 d=0.276651 t=487
+zhi dao 	知道	c=1 d=0.362402 t=487
+zhi lei 	之类	c=1 d=0.790571 t=487
+zhi qian 	之前	c=1 d=0.377192 t=487
+zhong ying 	中英	c=1 d=0.511709 t=487
+zhu ti 	主题	c=2 d=0.965672 t=487
+zi 	字	c=1 d=0.913931 t=487
+zi dai 	自带	c=2 d=0.596873 t=487
+zi dong 	自动	c=1 d=0.470011 t=487
+zi ji 	自己	c=2 d=1.01593 t=487
+zuo 	做	c=1 d=0.257947 t=487
+zuo tian 	昨天	c=1 d=0.571209 t=487
