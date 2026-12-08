@@ -1,0 +1,35 @@
+patch:
+  style/color_scheme: mac
+  style/color_scheme_dark: mac_dark
+  style/candidate_list_layout: linear
+  # look from lonr/rime-squirrel-macos-color-scheme
+  style/candidate_format: " [label]  [candidate] [comment]  "
+  style/label_font_point: 8
+  style/font_face: ""
+  # spacing from NestDream/rime-wechat-glass
+  style/corner_radius: 5
+  style/hilited_corner_radius: 4
+  style/border_height: 2
+  style/border_width: 4
+  style/line_spacing: 3
+  style/spacing: 4
+  preset_color_schemes/mac:
+    name: macOS Light
+    back_color: 0xf1f2f2
+    label_color: 0x808080
+    candidate_text_color: 0x494949
+    comment_text_color: 0x494949
+    hilited_candidate_back_color: 0xff7a00
+    hilited_candidate_label_color: 0xffffff
+    hilited_candidate_text_color: 0xffffff
+    hilited_comment_text_color: 0xffffff
+  preset_color_schemes/mac_dark:
+    name: macOS Dark
+    back_color: 0x393939
+    label_color: 0x7b7b7b
+    candidate_text_color: 0xebebeb
+    comment_text_color: 0xebebeb
+    hilited_candidate_back_color: 0xff840a
+    hilited_candidate_label_color: 0xffffff
+    hilited_candidate_text_color: 0xffffff
+    hilited_comment_text_color: 0xffffff

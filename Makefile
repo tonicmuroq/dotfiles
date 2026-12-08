@@ -1,4 +1,7 @@
-.PHONY: all nvim tmux zsh agents git kitty ssh iterm2 gcloud-auth-sync
+.PHONY: all nvim tmux zsh agents git kitty ssh iterm2 rime rime-sync gcloud-auth-sync
+
+SQUIRREL := /Library/Input Methods/Squirrel.app/Contents/MacOS/Squirrel
+RIME_ICE := $(CURDIR)/rime/rime-ice
 
 all: nvim tmux zsh agents git kitty ssh iterm2
 
@@ -40,6 +43,21 @@ iterm2:
 	defaults write com.googlecode.iterm2 TabStyleWithAutomaticOption -int 5
 	defaults write com.googlecode.iterm2 WindowNumber -bool false
 	defaults write com.googlecode.iterm2 "Default Bookmark Guid" -string "A2EA77C9-57BB-4497-B6C2-DC1E7B761E70"
+
+rime:
+	test -d $(RIME_ICE) || git clone --depth 1 https://github.com/iDvel/rime-ice.git $(RIME_ICE)
+	mkdir -p ~/Library/Rime
+	cd $(RIME_ICE) && for f in cn_dicts en_dicts lua opencc custom_phrase.txt $$(ls *.yaml | grep -vx -e squirrel.yaml -e weasel.yaml); do ln -sfn $(RIME_ICE)/$$f ~/Library/Rime/$$f; done
+	ln -sf $(CURDIR)/rime/default.custom.yaml ~/Library/Rime/default.custom.yaml
+	ln -sf $(CURDIR)/rime/rime_ice.custom.yaml ~/Library/Rime/rime_ice.custom.yaml
+	ln -sf $(CURDIR)/rime/squirrel.custom.yaml ~/Library/Rime/squirrel.custom.yaml
+	touch ~/Library/Rime/installation.yaml
+	grep -q '^sync_dir:' ~/Library/Rime/installation.yaml || printf "\nsync_dir: '$(CURDIR)/rime/sync'\n" >> ~/Library/Rime/installation.yaml
+	grep -q '^backup_config_files:' ~/Library/Rime/installation.yaml || printf '\nbackup_config_files: false\n' >> ~/Library/Rime/installation.yaml
+	"$(SQUIRREL)" --reload
+
+rime-sync:
+	"$(SQUIRREL)" --sync
 
 # MBP only: pushes gcloud login to macmini.local
 gcloud-auth-sync:

@@ -1,0 +1,57 @@
+patch:
+  engine/translators:
+    - punct_translator
+    - script_translator
+    - table_translator@custom_phrase
+    - table_translator@melt_eng
+    - table_translator@cn_en
+    - table_translator@radical_lookup
+    - lua_translator@*unicode
+    - lua_translator@*number_translator
+    - lua_translator@*calc_translator
+    - lua_translator@*force_gc
+  speller/algebra:
+    - erase/^hm$/
+    - erase/^m$/
+    - erase/^n$/
+    - erase/^ng$/
+    - abbrev/^([a-z]).+$/$1/
+    - abbrev/^([zcs]h).+$/$1/
+    - derive/^([nl])ve$/$1ue/
+    - derive/^([jqxy])u/$1v/
+    - derive/^([nl])ue$/$1ve/
+    - derive/^([jqxy])v/$1u/
+  punctuator/half_shape:
+    ',': ','
+    '.': '.'
+    '<': '<'
+    '>': '>'
+    '/': '/'
+    '?': '?'
+    ';': ';'
+    ':': ':'
+    "'": "'"
+    '"': '"'
+    '\': '\'
+    '|': '|'
+    '`': '`'
+    '~': '~'
+    '!': '!'
+    '@': '@'
+    '#': '#'
+    '%': '%'
+    '$': '$'
+    '^': '^'
+    '&': '&'
+    '*': '*'
+    '(': '('
+    ')': ')'
+    '-': '-'
+    '_': '_'
+    '+': '+'
+    '=': '='
+    '[': '['
+    ']': ']'
+    '{': '「'
+    '}': '」'
+  editor/bindings/Shift+BackSpace: delete_candidate

@@ -1,1 +1,4 @@
 nvim/lazy-lock.json
+rime/rime-ice/
+rime/sync/*/*
+!rime/sync/*/*.userdb.txt
