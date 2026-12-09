@@ -2,425 +2,1576 @@
 #@/db_name	rime_ice
 #@/db_type	userdb
 #@/rime_version	1.16.0
-#@/tick	1005
+#@/tick	7415
 #@/user_id	ddfdf2cd-b9d2-4a73-a857-7d4625de41e1
-a 	啊	c=11 d=2.63094 t=1005
-ai guo 	爱国	c=0 d=0.1 t=698
-ai guo ou da 	爱国殴打	c=1 d=1 t=699
-ai ni 	爱你	c=1 d=1 t=734
-an zhao 	按照	c=1 d=0.66365 t=1005
-an zhuang 	安装	c=1 d=1 t=967
-ao 	傲	c=1 d=0.606531 t=1005
-ao 	嗷	c=6 d=2.42058 t=1005
-ba 	吧	c=18 d=6.60755 t=1005
-ba 	把	c=14 d=4.11582 t=1005
-ba gua 	八卦	c=0 d=0.1 t=571
-ba gua na wo 	八卦那我	c=1 d=1 t=572
-bang wo 	帮我	c=5 d=1.20925 t=1005
-bei 	被	c=1 d=1 t=729
-ben di 	本地	c=1 d=0.429557 t=1005
-bi 	比	c=1 d=1 t=754
-bi jiao 	比较	c=1 d=1 t=877
-bi ni 	比你	c=1 d=1 t=744
-bi ru 	比如	c=1 d=0.529935 t=1005
-bian shang 	边上	c=1 d=1 t=940
-bian shi 	便是	c=1 d=1 t=939
-bie 	别	c=1 d=1 t=546
-bie de 	别的	c=1 d=1 t=567
-bie ren 	别人	c=2 d=1.11533 t=933
-bie shuo chu lai 	别说出来	c=1 d=1 t=856
-bing bu shi 	并不是	c=1 d=0.548812 t=1005
-bu 	不	c=2 d=1.63763 t=607
-bu dui 	不对	c=1 d=0.460704 t=1005
-bu guan 	不管	c=1 d=1 t=488
-bu guo 	不过	c=2 d=1.64726 t=775
-bu hui 	不会	c=2 d=0.273898 t=1005
-bu hui tai da 	不会太大	c=1 d=0.860708 t=1005
-bu ji de 	不记得	c=1 d=1 t=843
-bu shi 	不是	c=4 d=1.91831 t=1005
-bu suan 	不算	c=1 d=1 t=821
-bu tai xing 	不太行	c=1 d=0.522046 t=1005
-bu tong 	不同	c=1 d=1 t=526
-bu xing 	不行	c=1 d=0.412714 t=1005
-bu yao 	不要	c=1 d=1 t=847
-bu zhi dao 	不知道	c=3 d=0.351276 t=1005
-chong xin 	重新	c=1 d=0.694197 t=1005
-chou chou de 	臭臭的	c=1 d=1 t=992
-chu lai 	出来	c=1 d=0.543351 t=1005
-chuang jian 	创建	c=1 d=0.718924 t=1005
-ci ku 	词库	c=5 d=3.40374 t=1005
-ci pin 	词频	c=2 d=1.25744 t=1005
-ci yu 	词语	c=1 d=0.398519 t=1005
-da 	打	c=1 d=0.499074 t=1005
-da ba 	大把	c=1 d=0.562705 t=1005
-da gai lv 	大概率	c=1 d=1 t=726
-da kai 	打开	c=1 d=0.0889216 t=1005
-da wan 	打完	c=1 d=1 t=560
-dai lai 	带来	c=1 d=1 t=806
-dai lai de 	带来的	c=1 d=1 t=797
-dan shi 	但是	c=8 d=2.12937 t=1005
-dao 	到	c=3 d=1.32961 t=1005
-de 	地	c=1 d=1 t=642
-de 	得	c=1 d=1 t=643
-de 	的	c=71 d=14.7071 t=1005
-dei 	得	c=3 d=0.89763 t=1005
-di 	地	c=0 d=0.1 t=892
-di fang 	地方	c=1 d=1 t=548
-di geng nian qi 	地更年期	c=1 d=1 t=893
-di yi ge 	第一个	c=2 d=1.29229 t=1005
-dian 	点	c=1 d=1 t=803
-diao 	掉	c=1 d=0.279431 t=1005
-ding qi 	定期	c=2 d=0.960789 t=1005
-dou 	都	c=10 d=2.85394 t=1005
-dou shi 	都是	c=3 d=1.16757 t=1005
-du 	读	c=1 d=1 t=679
-dui 	对	c=2 d=0.332871 t=1005
-dui ba 	对吧	c=1 d=0.404542 t=1005
-dui bi 	对比	c=1 d=1 t=589
-dui yi 	对以	c=0 d=0.0410656 t=1005
-dui yi gong neng 	对以功能	c=1 d=0.412714 t=1005
-dui ying 	对应	c=1 d=0.414783 t=1005
-dui zhe 	对着	c=1 d=0.298197 t=1005
-duo 	多	c=3 d=2.7652 t=801
-duo ge 	多个	c=1 d=1 t=621
-ei 	欸	c=1 d=0.524663 t=1005
-ei 	诶	c=7 d=1.33977 t=1005
-fa 	法	c=1 d=0.289384 t=1005
-fa xian 	发现	c=1 d=1 t=692
-fan zheng 	反正	c=2 d=1.45841 t=647
-fan zui 	犯罪	c=1 d=1 t=490
-fang shi 	方式	c=1 d=0.677057 t=1005
-fen xiang 	分享	c=2 d=1.12515 t=1005
-fu gai 	覆盖	c=1 d=0.278037 t=1005
-fu hao lian jie 	符号链接	c=1 d=0.722527 t=1005
-gai 	改	c=1 d=0.704688 t=1005
-gai 	该	c=2 d=0.821207 t=1005
-gai cheng 	改成	c=3 d=0.942873 t=1005
-gai hui qu 	改回去	c=1 d=0.390628 t=1005
-gan jin er 	干劲儿	c=1 d=1 t=751
-gan jue 	感觉	c=4 d=2.50182 t=989
-gan sha 	干啥	c=1 d=1 t=574
-gao 	告	c=1 d=1 t=565
-gao 	搞	c=3 d=1.67857 t=815
-gao 	高	c=1 d=1 t=564
-gao bu ding 	搞不定	c=1 d=0.418952 t=1005
-gao cuo 	搞错	c=1 d=1 t=624
-gao liang 	高亮	c=1 d=0.683861 t=1005
-gao xin 	高薪	c=1 d=1 t=717
-ge 	个	c=4 d=1.98489 t=1005
-ge ren 	个人	c=1 d=0.767206 t=1005
-ge yue 	个月	c=1 d=1 t=707
-gei 	给	c=7 d=1.57788 t=1005
-gen 	跟	c=2 d=1.51685 t=770
-gen ni 	跟你	c=1 d=1 t=588
-geng nian qi 	更年期	c=0 d=0.1 t=892
-geng xin 	更新	c=1 d=0.687289 t=1005
-gong neng 	功能	c=0 d=0.0410656 t=1005
-gong zi 	工资	c=3 d=0.798516 t=1005
-gong zuo 	工作	c=1 d=1 t=719
-gou zi 	狗子	c=3 d=2.73892 t=936
-gou zi 	钩子	c=1 d=1 t=904
-gu shi 	股市	c=1 d=1 t=896
-guan xi 	关系	c=1 d=0.597501 t=1005
-guo 	过	c=1 d=1 t=658
-guo nei 	国内	c=1 d=1 t=724
-guo wai 	国外	c=1 d=1 t=715
-ha ha 	哈哈	c=3 d=0.559898 t=1005
-ha ha ha ha 	哈哈哈哈	c=1 d=0.416862 t=1005
-ha ha ha ha ha ha ha 	哈哈哈哈哈哈哈	c=0 d=0.18825 t=529
-ha ha ha ha ha ha ha ha 	哈哈哈哈哈哈哈哈	c=0 d=0.1 t=504
-ha ha ha ha ha ha ha ha ha ha ha 	哈哈哈哈哈哈哈哈哈哈哈	c=1 d=1 t=530
-ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha 	哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈	c=1 d=1 t=505
-hai 	还	c=2 d=0.941765 t=1005
-hai duo 	还多	c=1 d=1 t=756
-hai hao 	还好	c=1 d=1 t=779
-hai neng 	还能	c=1 d=1 t=713
-hai shi 	还是	c=4 d=1.21152 t=1005
-hai you 	还有	c=2 d=0.460704 t=1005
-hai zi 	孩子	c=0 d=0.1 t=536
-hai zi dao 	孩子到	c=1 d=1 t=537
-hao 	好	c=2 d=0.870856 t=1005
-hao kan 	好看	c=0 d=0.1 t=741
-hao kan dian 	好看点	c=0 d=0.1 t=505
-hao kan duo 	好看多	c=1 d=1 t=742
-hao li hai 	好厉害	c=1 d=1 t=689
-hao nan kan 	好难看	c=1 d=1 t=854
-hao xiang 	好像	c=3 d=0.895943 t=1005
-he 	和	c=4 d=0.833166 t=1005
-he he 	呵呵	c=1 d=0.557106 t=1005
-hen bang 	很棒	c=1 d=1 t=739
-hen duo ci 	很多次	c=1 d=0.970446 t=1005
-hen qiang 	很强	c=1 d=1 t=720
-hen shang xin 	很伤心	c=1 d=1 t=598
-heng 	哼	c=1 d=1 t=496
-hou xuan ci 	候选词	c=1 d=0.357007 t=1005
-hou xuan xiang 	候选项	c=1 d=0.479505 t=1005
-hua 	话	c=4 d=2.58869 t=1005
-hua bing 	滑冰	c=1 d=1 t=809
-hua bing 	画饼	c=1 d=1 t=810
-hua yu quan 	话语权	c=1 d=1 t=829
-huan 	换	c=1 d=1 t=652
-huang shu lang 	黄鼠狼	c=0 d=0.032628 t=1005
-huang shu lang de 	黄鼠狼的	c=1 d=0.327915 t=1005
-hui 	会	c=1 d=0.467666 t=1005
-hui xiang 	回想	c=1 d=1 t=867
-hun shu 	混输	c=1 d=0.514274 t=1005
-ji ba 	鸡巴	c=1 d=1 t=935
-ji de 	记得	c=2 d=1.20495 t=925
-ji qi 	机器	c=3 d=0.284678 t=1005
-ji qi 	极其	c=1 d=0.265803 t=1005
-jia 	加	c=1 d=1 t=683
-jia 	家	c=2 d=1.97531 t=682
-jia ru 	加入	c=1 d=0.680451 t=1005
-jia shang le 	加上了	c=1 d=0.980199 t=1005
-jia xin 	加薪	c=1 d=1 t=559
-jian ju 	间距	c=2 d=0.697676 t=1005
-jiang jie 	讲解	c=1 d=0.579842 t=1005
-jiang zi 	酱紫	c=1 d=0.609571 t=1005
-jiao gei 	交给	c=1 d=0.427415 t=1005
-jin cheng 	进程	c=1 d=0.444858 t=1005
-jin tian 	今天	c=1 d=0.918512 t=1005
-jing 	惊	c=1 d=1 t=736
-jing 	经	c=1 d=1 t=735
-jiu 	就	c=8 d=2.7997 t=1005
-jiu shi 	就是	c=5 d=1.40182 t=1005
-ju li 	距离	c=1 d=0.810584 t=1005
-jue de 	觉得	c=6 d=1.3186 t=1005
-kai 	开	c=1 d=0.367879 t=1005
-kan 	看	c=6 d=2.7894 t=930
-kan kan 	看看	c=2 d=1.38589 t=1005
-kan qi lai bu xiang 	看起来不像	c=1 d=0.477114 t=1005
-kao lv 	考虑	c=1 d=0.909373 t=1005
-ke 	可	c=1 d=1 t=955
-ke neng 	可能	c=2 d=0.790571 t=1005
-ke yi 	可以	c=15 d=6.6611 t=1005
-ken ding 	肯定	c=2 d=1.6942 t=798
-ku jiao 	裤脚	c=1 d=1 t=852
-kuai jie jian 	快捷键	c=1 d=0.453845 t=1005
-kuai su 	快速	c=1 d=1 t=656
-kuan 	宽	c=1 d=1 t=851
-kuang kuang 	框框	c=1 d=0.382893 t=1005
-la 	啦	c=1 d=0.733447 t=1005
-lai 	来	c=2 d=0.83527 t=1005
-lai de 	来的	c=1 d=0.404542 t=1005
-lan se 	蓝色	c=2 d=1.54218 t=1005
-lao ban 	老板	c=1 d=1 t=558
-lao shi shuo 	老实说	c=1 d=1 t=628
-le 	了	c=31 d=5.59923 t=1005
-li 	里	c=2 d=1.3624 t=987
-li ma 	立马	c=1 d=1 t=554
-li mian 	里面	c=1 d=0.666977 t=1005
-ling wai 	另外	c=2 d=0.740818 t=1005
-liu ge yue 	六个月	c=2 d=1.66663 t=1005
-ma 	吗	c=14 d=3.60133 t=1005
-mai 	买	c=3 d=2.63485 t=880
-mao bing 	毛病	c=0 d=0.1 t=794
-mei 	没	c=10 d=3.78358 t=1001
-mei sha 	没啥	c=1 d=1 t=828
-mei shi 	没事	c=1 d=1 t=857
-mei you 	没有	c=6 d=1.23767 t=1005
-mian shi 	面试	c=1 d=1 t=872
-mo ren 	默认	c=1 d=0.496585 t=1005
-mo xing 	模型	c=1 d=0.431711 t=1005
-mu lu 	目录	c=2 d=1.10487 t=974
-na 	拿	c=1 d=1 t=706
-na 	那	c=5 d=2.39047 t=1005
-na bian 	那边	c=1 d=1 t=998
-na ge 	那个	c=3 d=0.535067 t=1005
-na ke yi 	那可以	c=1 d=0.481909 t=1005
-na li 	哪里	c=3 d=0.848022 t=1005
-na li 	那里	c=1 d=0.400517 t=1005
-na shi 	那是	c=1 d=1 t=765
-na wo 	那我	c=1 d=1.08694 t=599
-na wo de 	那我的	c=0 d=0.1 t=505
-na wo de hao kan dian 	那我的好看点	c=1 d=1 t=506
-na xie 	那些	c=1 d=0.737123 t=1005
-na ye 	那也	c=1 d=0.615697 t=1005
-na zhong 	那种	c=1 d=1 t=850
-nan 	难	c=1 d=0.0884781 t=1005
-nan shou 	难受	c=2 d=1.40052 t=956
-ne 	呢	c=6 d=2.48498 t=1005
-neng 	能	c=1 d=1 t=705
-ni 	你	c=19 d=3.68287 t=1005
-ni men 	你们	c=2 d=0.969276 t=1005
-nian zhong zong jie 	年终总结	c=1 d=1 t=858
-ning meng 	柠檬	c=1 d=1 t=961
-o 	哦	c=5 d=1.1867 t=1005
-ou da 	殴打	c=0 d=0.1 t=698
-pa 	怕	c=1 d=1 t=623
-pao 	跑	c=4 d=1.98652 t=1005
-pao lu 	跑路	c=1 d=1 t=542
-pao qi lai 	跑起来	c=1 d=0.433874 t=1005
-pei ban 	陪伴	c=1 d=1 t=909
-pei gen 	培根	c=1 d=1 t=962
-pei zhi 	配置	c=2 d=0.713192 t=1005
-pei zhi wen jian 	配置文件	c=1 d=1 t=650
-peng you 	朋友	c=1 d=1 t=639
-qi guai 	奇怪	c=2 d=0.394554 t=1005
-qi shi 	其实	c=1 d=1 t=999
-qi ta 	其他	c=1 d=0.440432 t=1005
-qi ta ren 	其他人	c=1 d=1 t=613
-qian 	前	c=1 d=0.729789 t=1005
-qian 	钱	c=2 d=1.57658 t=1005
-qian se 	浅色	c=1 d=0.438235 t=1005
-qie huan 	切换	c=1 d=0.433874 t=1005
-qiu qiu 	求求	c=2 d=0.484786 t=1005
-qu 	去	c=7 d=1.56355 t=1005
-qu diao 	去掉	c=1 d=0.364219 t=1005
-que ding 	确定	c=1 d=1 t=532
-que shi 	确实	c=1 d=0.66365 t=1005
-ran hou 	然后	c=1 d=0.683861 t=1005
-rang 	让	c=1 d=0.628135 t=1005
-re re 	热热	c=1 d=0.927743 t=1005
-rong zi 	融资	c=1 d=0.814647 t=1005
-ru guo 	如果	c=1 d=0.802519 t=1005
-sha 	啥	c=4 d=1.13283 t=1005
-shang 	上	c=3 d=1.35606 t=966
-shang ci 	上次	c=1 d=1 t=830
-shang mian 	上面	c=1 d=1 t=755
-shang qu 	上去	c=1 d=1 t=976
-shang xia 	上下	c=2 d=1.31037 t=746
-shang xin 	伤心	c=1 d=1 t=878
-shang zhou 	上周	c=1 d=1 t=504
-shao 	烧	c=1 d=0.843665 t=1005
-shao qian 	烧钱	c=1 d=0.869358 t=1005
-shen me 	什么	c=5 d=1.23277 t=1005
-sheng cheng 	生成	c=1 d=0.470011 t=1005
-sheng yu 	剩余	c=1 d=0.831104 t=1005
-shi 	是	c=27 d=6.49866 t=1005
-shi bu shi 	是不是	c=5 d=1.84234 t=1005
-shi hou 	时候	c=2 d=1.35345 t=827
-shi qing 	事情	c=2 d=0.261846 t=1005
-shou 	手	c=1 d=0.250324 t=1005
-shu ru 	输入	c=5 d=1.65275 t=1005
-shu ru fa 	输入法	c=1 d=1 t=986
-shu xu guan 	鼠须管	c=11 d=2.42956 t=1005
-shuo 	说	c=9 d=1.72371 t=1005
-shuo ming 	说明	c=1 d=1 t=669
-si kao 	思考	c=1 d=0.759572 t=1005
-sou 	搜	c=3 d=1.58998 t=1005
-su yi 	素以	c=1 d=1 t=947
-suan 	算	c=5 d=1.85294 t=1005
-suo yi 	所以	c=5 d=1.2332 t=1005
-ta 	他	c=6 d=1.87056 t=1005
-ta men 	他们	c=1 d=1 t=791
-ta shi 	他是	c=0 d=0.0802519 t=1005
-ta shi shuo 	他是说	c=1 d=0.806541 t=1005
-tai chang 	太长	c=1 d=0.349938 t=1005
-tai da 	太大	c=2 d=1.75639 t=1005
-tai gao le 	太高了	c=1 d=1 t=513
-te bie shi 	特别是	c=1 d=1 t=750
-tian jia 	添加	c=1 d=1 t=984
-tiao zheng 	调整	c=1 d=0.472367 t=1005
-tong bu 	同步	c=2 d=0.839457 t=1005
-tong yang 	同样	c=1 d=1 t=972
-tou kan 	偷看	c=1 d=1 t=498
-wa 	哇	c=1 d=0.852144 t=1005
-wai bian kuang 	外边框	c=1 d=0.343009 t=1005
-wai guan 	外观	c=1 d=0.677057 t=1005
-wai kuang 	外框	c=1 d=0.690734 t=1005
-wan 	玩	c=1 d=1 t=932
-wei shen me 	为什么	c=1 d=0.895834 t=1005
-wei yi 	卫衣	c=1 d=1 t=834
-wen dang 	文档	c=1 d=1 t=663
-wen nuan 	温暖	c=1 d=1 t=907
-wen ti 	问题	c=3 d=0.727187 t=1005
-wo 	我	c=49 d=12.0524 t=1005
-wo de 	我的	c=1 d=1 t=737
-wo kao 	我靠	c=1 d=0.565525 t=1005
-wo men 	我们	c=1 d=0.362402 t=1005
-wo zhi dao 	我知道	c=1 d=0.615697 t=1005
-wu fa 	无法	c=1 d=0.927743 t=1005
-wu song 	雾凇	c=1 d=0.585669 t=1005
-xi xi xi 	嘻嘻嘻	c=1 d=0.379083 t=1005
-xia mian 	下面	c=1 d=1 t=753
-xian zai 	现在	c=4 d=1.16428 t=1005
-xiang 	想	c=5 d=1.6223 t=1005
-xiang xiang 	想想	c=1 d=1 t=794
-xiao si wo le 	笑死我了	c=2 d=0.51786 t=1005
-xin de 	新的	c=1 d=1 t=1002
-xin xin xiang rong 	欣欣向荣	c=1 d=1 t=900
-xing ba 	行吧	c=1 d=0.980199 t=1005
-xu ei xia 	许欸下	c=-1 d=0.390628 t=1005
-xu yuan 	许愿	c=2 d=0.679531 t=1005
-xu yuan ji 	许愿机	c=1 d=0.29671 t=1005
-xuan yao 	炫耀	c=1 d=1 t=701
-xue xi le 	学习了	c=1 d=0.315058 t=1005
-ya 	呀	c=3 d=0.927774 t=1005
-yan shen 	延伸	c=1 d=0.348192 t=1005
-yang zi 	样子	c=2 d=0.694817 t=1005
-yao 	要	c=7 d=1.07776 t=1005
-yao bu 	要不	c=1 d=0.360595 t=1005
-yao shi 	要是	c=1 d=1 t=805
-ye 	也	c=10 d=3.13428 t=1005
-ye bu hao 	也不好	c=1 d=1 t=897
-ye bu hui 	也不会	c=1 d=1 t=871
-ye bu zhi dao 	也不知道	c=1 d=1 t=873
-ye mei 	也没	c=0 d=0.1 t=794
-ye mei mao bing 	也没毛病	c=1 d=1 t=795
-ye shi 	也是	c=1 d=1 t=971
-yi ci 	一次	c=3 d=1.20525 t=1005
-yi ge 	一个	c=5 d=0.850146 t=1005
-yi jing 	已经	c=2 d=1.91851 t=981
-yi nian 	一年	c=1 d=1 t=704
-yi qi 	一起	c=1 d=1 t=772
-yi si 	意思	c=1 d=0.509156 t=1005
-yi xia 	一下	c=6 d=2.00091 t=1005
-yi xie 	一些	c=1 d=0.463013 t=1005
-yi yang 	一样	c=2 d=0.313486 t=1005
-yi zhong 	一种	c=1 d=1 t=899
-yin wei 	因为	c=2 d=1.60351 t=823
-ying gai 	应该	c=8 d=3.46566 t=1005
-ying ying 	硬硬	c=1 d=1 t=990
-ying ying ying 	嘤嘤嘤	c=1 d=1 t=941
-yong 	用	c=9 d=2.9411 t=1005
-you 	又	c=1 d=0.955997 t=1005
-you 	有	c=7 d=1.73457 t=1005
-you dian 	有点	c=1 d=1 t=510
-you dian xiang 	有点像	c=1 d=0.331211 t=1005
-you hua 	优化	c=1 d=1 t=730
-you mei you 	有没有	c=1 d=0.543351 t=1005
-you ren 	有人	c=1 d=1 t=769
-yu lan 	预览	c=1 d=1 t=760
-yuan jiao 	圆角	c=2 d=0.710771 t=1005
-yuan lai 	原来	c=1 d=0.591555 t=1005
-yuan lai shi 	原来是	c=1 d=0.603506 t=1005
-yuan sheng 	原生	c=1 d=0.436049 t=1005
-zai 	在	c=8 d=2.52718 t=1005
-zen me 	怎么	c=3 d=1.29538 t=993
-zen me yang 	怎么样	c=3 d=1.63743 t=1005
-zhao 	找	c=3 d=0.798044 t=1005
-zhao dao 	找到	c=1 d=1 t=714
-zhe ge 	这个	c=22 d=4.4204 t=1005
-zhe ji tian 	这几天	c=1 d=1 t=637
-zhe liang ge 	这两个	c=1 d=0.283654 t=1005
-zhe me 	这么	c=1 d=0.0880368 t=1005
-zhe me duo 	这么多	c=1 d=1 t=748
-zhe me jiu 	这么久	c=1 d=1 t=994
-zhe shi hou 	这时候	c=1 d=1 t=903
-zhe wan yi er 	这玩意儿	c=1 d=0.588605 t=1005
-zhe yang 	这样	c=4 d=2.53402 t=1005
-zhe zhong 	这种	c=2 d=0.643369 t=1005
-zhen de 	真的	c=1 d=0.329559 t=1005
-zhen de shi 	真的是	c=1 d=0.29523 t=1005
-zhen hao 	真好	c=1 d=1 t=767
-zhen mei hao 	真美好	c=1 d=1 t=942
-zheng ge 	整个	c=1 d=0.276651 t=1005
-zheng qu 	争取	c=1 d=1 t=862
-zhi dao 	知道	c=5 d=0.450175 t=1005
-zhi de 	值得	c=1 d=1 t=634
-zhi lei 	之类	c=1 d=0.790571 t=1005
-zhi qian 	之前	c=1 d=0.377192 t=1005
-zhong ying 	中英	c=1 d=0.511709 t=1005
-zhu ti 	主题	c=2 d=0.965672 t=1005
-zhu yao shi 	主要是	c=1 d=1 t=865
-zi 	字	c=1 d=0.913931 t=1005
-zi dai 	自带	c=2 d=0.596873 t=1005
-zi dong 	自动	c=1 d=0.470011 t=1005
-zi ji 	自己	c=3 d=1.01593 t=1005
-zui duo 	最多	c=1 d=1 t=644
-zui hou 	最后	c=1 d=1 t=605
-zui hou yi ci 	最后一次	c=1 d=1 t=700
-zui jin 	最近	c=1 d=1 t=866
-zuo 	做	c=2 d=0.257947 t=1005
-zuo tian 	昨天	c=1 d=0.571209 t=1005
+a 	啊	c=86 d=2.63094 t=7415
+a 	阿	c=1 d=0.101809 t=6832
+a mei 	阿妹	c=1 d=1 t=5376
+a zhe ge ge 	阿哲哥哥	c=2 d=1.11648 t=7263
+ai guo 	爱国	c=0 d=0.0215456 t=7415
+ai guo ou da 	爱国殴打	c=1 d=0.216536 t=7415
+ai ni 	爱你	c=1 d=0.257947 t=7415
+an 	按	c=2 d=1.0004 t=5468
+an quan 	安全	c=1 d=1 t=4835
+an quan wen ti 	安全问题	c=1 d=1 t=3213
+an zhao 	按照	c=2 d=0.66365 t=7415
+an zhuang 	安装	c=1 d=0.826959 t=7415
+ao 	傲	c=1 d=0.606531 t=7415
+ao 	嗷	c=28 d=2.42058 t=7415
+ba 	吧	c=182 d=6.60755 t=7415
+ba 	把	c=32 d=4.11582 t=7415
+ba ba 	粑粑	c=0 d=0.1 t=5931
+ba gua 	八卦	c=0 d=0.0114178 t=7415
+ba gua na wo 	八卦那我	c=1 d=0.11475 t=7415
+ba liao 	罢了	c=0 d=0.1 t=3317
+ba ma 	爸妈	c=2 d=1.00008 t=7246
+bai tao 	白桃	c=1 d=1 t=5965
+bai tao 	败逃	c=1 d=1 t=5964
+bai tian 	白天	c=1 d=1 t=6019
+bai yan lang 	白眼狼	c=1 d=1 t=5563
+ban 	办	c=3 d=2.83785 t=2759
+ban fa 	办法	c=7 d=1.00033 t=6308
+ban gong shi 	办公室	c=3 d=1.04772 t=2264
+ban nian 	半年	c=1 d=1 t=3585
+ban zhe 	拌着	c=0 d=0.1 t=4927
+ban zhe fan 	拌着饭	c=1 d=1 t=4928
+ban zhuan 	搬砖	c=1 d=1 t=4693
+bang ding 	绑定	c=16 d=1.00009 t=6906
+bang wo 	帮我	c=9 d=1.20925 t=7415
+bao bao 	抱抱	c=4 d=1.00014 t=7210
+bao guo 	报过	c=1 d=1 t=2984
+bao liu 	保留	c=2 d=1.89137 t=6683
+bao lu 	暴露	c=1 d=1 t=1839
+bao yu 	暴雨	c=1 d=1 t=4134
+bao zai yi qi 	抱在一起	c=1 d=1 t=6950
+bei 	呗	c=2 d=1 t=5509
+bei 	被	c=10 d=0.707906 t=7415
+bei ni 	被你	c=1 d=0.818924 t=6941
+bei ni cao she 	被你操射	c=1 d=1 t=6942
+ben di 	本地	c=5 d=0.429557 t=7415
+ben lai 	本来	c=2 d=1 t=4849
+ben shen 	本身	c=1 d=1 t=5071
+bi 	比	c=1 d=0.285076 t=7415
+bi 	逼	c=1 d=1 t=6066
+bi jiao 	比较	c=3 d=0.527292 t=7415
+bi jing 	毕竟	c=1 d=1 t=5447
+bi li 	比例	c=1 d=1 t=1733
+bi mian 	避免	c=2 d=1.00002 t=4675
+bi ni 	比你	c=1 d=0.271173 t=7415
+bi ru 	比如	c=7 d=0.684317 t=7415
+bi xu 	必须	c=4 d=1.00153 t=3833
+bi yao 	必要	c=1 d=1 t=5156
+bi zhe 	逼着	c=1 d=1 t=5596
+bian 	变	c=1 d=1 t=2202
+bian 	边	c=1 d=1 t=2201
+bian 	遍	c=1 d=1 t=5174
+bian cheng 	变成	c=3 d=1.62726 t=2515
+bian dang 	便当	c=2 d=1.77492 t=4195
+bian shang 	边上	c=1 d=0.722527 t=7415
+bian shi 	便是	c=1 d=0.718924 t=7415
+bian yi 	编译	c=1 d=1 t=1805
+biao 	标	c=1 d=1 t=4831
+biao ji 	标记	c=1 d=1 t=4684
+biao jie 	表姐	c=1 d=1 t=5196
+biao qing 	表情	c=2 d=1.12307 t=7114
+biao shi 	表示	c=1 d=1 t=7186
+biao zhun 	标准	c=1 d=1 t=6077
+bie 	别	c=6 d=0.224688 t=7415
+bie de 	别的	c=1 d=0.111917 t=7415
+bie ren 	别人	c=6 d=0.778139 t=7415
+bie ren jia 	别人家	c=1 d=1 t=5714
+bie shuo chu lai 	别说出来	c=1 d=0.474734 t=7415
+bing bu hui 	并不会	c=1 d=1 t=6429
+bing bu shi 	并不是	c=1 d=0.548812 t=7415
+bu 	不	c=61 d=0.640877 t=7415
+bu da 	不大	c=1 d=1 t=5890
+bu dao 	不到	c=1 d=1 t=3791
+bu dong 	不懂	c=2 d=1.87372 t=4231
+bu dui 	不对	c=7 d=0.460704 t=7415
+bu gou 	不够	c=1 d=1 t=6733
+bu gou hen 	不够狠	c=0 d=0.1 t=7405
+bu guan 	不管	c=6 d=0.0753961 t=7415
+bu guo 	不过	c=9 d=1.32729 t=7415
+bu hao 	不好	c=1 d=1 t=6978
+bu hui 	不会	c=3 d=0.273898 t=7415
+bu hui tai da 	不会太大	c=1 d=0.860708 t=7415
+bu ji de 	不记得	c=2 d=0.444858 t=7415
+bu neng 	不能	c=2 d=1 t=4378
+bu ran 	不然	c=1 d=1 t=2751
+bu shi 	不是	c=28 d=2.60468 t=7415
+bu shu 	部署	c=23 d=1.62733 t=7412
+bu suan 	不算	c=1 d=0.398519 t=7415
+bu tai gou 	不太够	c=1 d=1 t=6981
+bu tai neng 	不太能	c=1 d=1 t=1808
+bu tai xing 	不太行	c=1 d=0.522046 t=7415
+bu ting 	不停	c=1 d=1 t=1620
+bu tong 	不同	c=1 d=0.0911727 t=7415
+bu xing 	不行	c=1 d=0.412714 t=7415
+bu yao 	不要	c=10 d=0.453845 t=7415
+bu yong 	不用	c=4 d=1.09178 t=5021
+bu zhi 	不止	c=1 d=1 t=2816
+bu zhi dao 	不知道	c=10 d=0.351276 t=7415
+cai 	才	c=5 d=1.01321 t=4726
+cai dan 	菜单	c=1 d=1 t=1326
+cai neng 	才能	c=1 d=1 t=3126
+cai xing 	才行	c=1 d=1 t=6971
+cai you 	才有	c=1 d=1 t=3676
+cao she 	操射	c=1 d=0.822527 t=6941
+ce 	测	c=1 d=1 t=4484
+ce shi 	测试	c=11 d=2.90556 t=7008
+cha 	差	c=3 d=1.13399 t=7213
+cha 	查	c=4 d=1.00016 t=5027
+cha bu duo 	差不多	c=1 d=1 t=2022
+cha jian 	插件	c=1 d=1 t=1776
+chan 	产	c=1 d=1 t=7307
+chang jing 	场景	c=4 d=2.89914 t=4425
+chang qi 	长期	c=2 d=1.05558 t=4348
+chang sha 	长沙	c=4 d=1.7788 t=7252
+chang shi 	尝试	c=3 d=1.0032 t=5042
+chang zi 	厂子	c=1 d=1 t=5217
+chao 	炒	c=1 d=1 t=1526
+chao guo 	超过	c=1 d=1 t=5644
+che di 	彻底	c=1 d=1 t=3543
+che zhan 	车站	c=1 d=1 t=5707
+chen shan 	衬衫	c=1 d=1 t=5656
+chen zhe ge 	趁这个	c=1 d=1 t=1773
+cheng de 	撑的	c=1 d=1 t=5848
+cheng gong 	成功	c=1 d=1 t=2242
+cheng li 	成立	c=1 d=1 t=4568
+chi 	吃	c=21 d=1.78382 t=7094
+chi bao le 	吃饱了	c=1 d=1 t=5847
+chi ou ge nei xin 	吃讴歌内心	c=2 d=1 t=7402
+chi wan le 	吃完了	c=1 d=1 t=1584
+chi you 	持有	c=1 d=1 t=4662
+chong fu 	重复	c=1 d=1 t=5186
+chong gou 	重构	c=2 d=1.65705 t=5354
+chong tu 	冲突	c=1 d=1 t=2953
+chong xin 	重新	c=14 d=0.946627 t=7415
+chou 	丑	c=1 d=1 t=5423
+chou chou de 	臭臭的	c=1 d=0.937067 t=7415
+chou shi 	丑事	c=1 d=1 t=5426
+chu 	出	c=2 d=1 t=7069
+chu 	初	c=3 d=1.05794 t=7068
+chu hai 	出海	c=1 d=1 t=6868
+chu kou 	出口	c=1 d=1 t=7334
+chu lai 	出来	c=7 d=0.860146 t=7415
+chu le 	除了	c=1 d=1 t=2396
+chu li 	处理	c=11 d=2.11708 t=6192
+chu sheng 	畜生	c=1 d=1 t=7144
+chu xian 	出现	c=2 d=1.96561 t=5339
+chuan 	穿	c=1 d=1 t=5655
+chuan chu qu 	传出去	c=1 d=1 t=1859
+chuan guo 	穿过	c=1 d=1 t=5640
+chuan jian 	船舰	c=1 d=1 t=2131
+chuang jian 	创建	c=8 d=0.718924 t=7415
+ci 	词	c=1 d=1 t=5747
+ci ku 	词库	c=6 d=3.40374 t=7415
+ci pan 	磁盘	c=0 d=0.1 t=1022
+ci pan bu da 	磁盘不大	c=1 d=1 t=1023
+ci pin 	词频	c=5 d=1.25744 t=7415
+ci xu 	词序	c=1 d=1 t=7296
+ci yu 	词语	c=1 d=0.398519 t=7415
+cong 	从	c=2 d=1 t=6414
+cong nan 	从南	c=0 d=0.1 t=6532
+cong nan zhan 	从南站	c=1 d=1 t=6533
+cun 	存	c=1 d=1 t=4032
+cun chu 	存储	c=2 d=1.99501 t=5109
+cun zai 	存在	c=2 d=1.00779 t=4887
+cuo 	错	c=1 d=1 t=4311
+cuo wei 	错位	c=1 d=1 t=1475
+cuo wu 	错误	c=3 d=2.851 t=4888
+da 	大	c=1 d=1 t=4342
+da 	打	c=1 d=0.499074 t=7415
+da an 	答案	c=1 d=1 t=5951
+da ba 	大把	c=1 d=0.562705 t=7415
+da bu fen 	大部分	c=1 d=1 t=5855
+da chu lai 	打出来	c=1 d=1 t=2394
+da chu lai 	答出来	c=1 d=1 t=2393
+da dao 	大道	c=1 d=1 t=5956
+da dao 	达到	c=0 d=0.1 t=5954
+da fang 	大方	c=1 d=1 t=3009
+da gai 	大概	c=2 d=1.98511 t=7162
+da gai lv 	大概率	c=1 d=0.247833 t=7415
+da jia 	大家	c=8 d=1.04479 t=6524
+da kai 	打开	c=9 d=0.0889216 t=7415
+da kang 	大炕	c=2 d=1.03176 t=6955
+da kang shang 	大炕上	c=1 d=1 t=6237
+da wan 	打完	c=1 d=0.108067 t=7415
+da wan shang 	大晚上	c=1 d=1 t=4537
+da yi die 	大姨爹	c=1 d=1 t=5538
+da yi ma 	大姨妈	c=1 d=1 t=5537
+dai 	呆	c=1 d=1 t=7237
+dai 	带	c=6 d=2.01772 t=7062
+dai lai 	带来	c=1 d=0.369723 t=7415
+dai lai de 	带来的	c=1 d=0.353455 t=7415
+dai ma 	代码	c=8 d=3.48899 t=5264
+dai shu 	袋鼠	c=1 d=1 t=1985
+dan chao fan 	蛋炒饭	c=1 d=1 t=1527
+dan dan 	蛋蛋	c=0 d=0.1 t=5915
+dan dian 	单点	c=1 d=1 t=1523
+dan dian gu zhang 	单点故障	c=1 d=1 t=1541
+dan du 	单独	c=1 d=1 t=2569
+dan shi 	但是	c=29 d=2.12937 t=7415
+dang 	当	c=2 d=1.00034 t=6313
+dang qian 	当前	c=1 d=1 t=4719
+dang shi 	当时	c=1 d=1 t=2645
+dao 	到	c=36 d=1.32961 t=7415
+dao di 	到底	c=1 d=1 t=6817
+dao dian 	到点	c=1 d=1 t=1098
+dao qian 	道歉	c=1 d=1 t=4544
+dao shi 	倒是	c=1 d=1 t=3281
+de 	地	c=1 d=0.162838 t=7415
+de 	得	c=3 d=0.65377 t=7415
+de 	的	c=417 d=14.7071 t=7415
+de yi 	得意	c=1 d=1 t=4840
+dei 	得	c=22 d=0.89763 t=7415
+deng 	等	c=6 d=1.00307 t=6571
+deng chu 	登出	c=2 d=1.80252 t=5120
+deng deng 	等等	c=2 d=1.1028 t=3291
+deng lu 	登录	c=13 d=1.01818 t=6176
+deng xia 	等下	c=2 d=1.01122 t=4385
+deng yu 	等于	c=1 d=1 t=7394
+di 	低	c=1 d=1 t=2005
+di 	地	c=3 d=0.124455 t=7415
+di 	滴	c=0 d=0.1 t=5982
+di di da da 	嘀嘀嗒嗒	c=1 d=1 t=4688
+di er ci 	第二次	c=2 d=1 t=6536
+di er tian 	第二天	c=1 d=1 t=5930
+di fang 	地方	c=4 d=0.101774 t=7415
+di geng nian qi 	地更年期	c=1 d=0.571209 t=7415
+di ji 	低级	c=1 d=1 t=5830
+di ma 	底码	c=1 d=1 t=5170
+di qu 	地区	c=1 d=1 t=2680
+di san ge 	第三个	c=1 d=1 t=4917
+di yi ci 	第一次	c=2 d=1.90937 t=4750
+di yi ge 	第一个	c=5 d=1.29229 t=7415
+di yi ye 	第一页	c=1 d=1 t=5467
+di zhi 	地址	c=2 d=1.89137 t=6097
+dian 	点	c=10 d=0.364219 t=7415
+dian de 	点的	c=0 d=0.1 t=7258
+dian li 	店里	c=1 d=1 t=7088
+dian li 	电力	c=1 d=1 t=7087
+dian shang 	电商	c=1 d=1 t=6869
+dian ying 	电影	c=1 d=1 t=6960
+diao 	掉	c=6 d=0.279431 t=7415
+diao yan 	调研	c=1 d=1 t=3545
+diao yong 	调用	c=1 d=1 t=4115
+ding 	顶	c=1 d=1 t=6885
+ding qi 	定期	c=5 d=0.960789 t=7415
+ding shi ren wu 	定时任务	c=1 d=1 t=1097
+ding yue 	订阅	c=1 d=1 t=7392
+ding zhu 	叮嘱	c=1 d=1 t=6546
+ding zhu 	盯住	c=1 d=1 t=6547
+dong 	动	c=1 d=1 t=4379
+dong 	懂	c=1 d=1 t=4974
+dong xi 	东西	c=6 d=1.51529 t=7095
+dou 	都	c=55 d=2.85394 t=7415
+dou hao 	逗号	c=1 d=1 t=6760
+dou shi 	都是	c=11 d=1.16757 t=7415
+dou ting 	都挺	c=0 d=0.1 t=5360
+dou ting hao xiao 	都挺好笑	c=1 d=1 t=5361
+du 	堵	c=2 d=1.47001 t=3313
+du 	读	c=7 d=0.19593 t=7415
+du dao 	督导	c=1 d=1 t=3366
+du li 	独立	c=1 d=1 t=4708
+du te 	独特	c=1 d=1 t=1451
+du zhu 	堵住	c=1 d=1 t=3127
+dui 	对	c=14 d=1.03072 t=7415
+dui ba 	对吧	c=4 d=0.404542 t=7415
+dui bi 	对比	c=3 d=0.12493 t=7415
+dui fang 	对方	c=1 d=1 t=5621
+dui ren 	对人	c=1 d=1 t=5606
+dui yi 	对以	c=0 d=0.0410656 t=7415
+dui yi gong neng 	对以功能	c=1 d=0.412714 t=7415
+dui ying 	对应	c=1 d=0.414783 t=7415
+dui zhe 	对着	c=3 d=0.298197 t=7415
+duo 	多	c=8 d=1.95631 t=7415
+duo ge 	多个	c=1 d=0.146607 t=7415
+duo hao 	多好	c=2 d=1.98511 t=5526
+duo jiu 	多久	c=1 d=1 t=3756
+duo shao 	多少	c=2 d=1 t=7395
+duo shao qian 	多少钱	c=1 d=1 t=1646
+duo yu 	多余	c=1 d=1 t=1912
+e 	额	c=2 d=1 t=6758
+e 	饿	c=0 d=0.1 t=1898
+e wai 	额外	c=4 d=1.0005 t=6651
+e yi si 	饿意思	c=1 d=1 t=1899
+ei 	欸	c=1 d=0.524663 t=7415
+ei 	诶	c=19 d=1.33977 t=7415
+en 	嗯	c=6 d=1.134 t=6340
+en lo 	嗯咯	c=1 d=1 t=4189
+en na 	嗯呐	c=2 d=1 t=7199
+er hu 	二虎	c=0 d=0.1 t=1333
+er hu ge ge 	二虎哥哥	c=1 d=1 t=1334
+er lai 	而来	c=1 d=1 t=2092
+er qie 	而且	c=2 d=1.00094 t=4214
+er shi ji nian 	二十几年	c=1 d=1 t=5225
+er yi 	而已	c=2 d=1.00164 t=2485
+fa 	发	c=6 d=1.00327 t=6590
+fa 	法	c=7 d=0.289384 t=7415
+fa ban 	发版	c=1 d=1 t=1653
+fa ban 	法办	c=1 d=1 t=1652
+fa dao 	发到	c=1 d=1 t=1508
+fa de 	发得	c=1 d=1 t=1736
+fa song 	发送	c=1 d=1 t=1622
+fa xian 	发现	c=9 d=0.209088 t=7415
+fa you jian 	发邮件	c=1 d=1 t=4074
+fan 	翻	c=1 d=1 t=5466
+fan 	饭	c=1 d=1.07047 t=4997
+fan fan 	翻翻	c=1 d=1 t=7167
+fan hui 	返回	c=1 d=1 t=6421
+fan ren 	烦人	c=1 d=1 t=1546
+fan tou 	烦透	c=1 d=1 t=4604
+fan ye 	翻页	c=4 d=1.98166 t=2215
+fan zheng 	反正	c=8 d=0.243496 t=7415
+fan zui 	犯罪	c=1 d=0.0761538 t=7415
+fang 	放	c=2 d=1 t=5749
+fang dong 	房东	c=1 d=1 t=2729
+fang fa 	方法	c=2 d=1.98511 t=4702
+fang fang 	放放	c=1 d=1 t=6209
+fang guo 	放过	c=0 d=0.1 t=6844
+fang shi 	方式	c=5 d=0.677057 t=7415
+fang wen 	访问	c=1 d=1 t=4728
+fei chang 	非常	c=1 d=1 t=2652
+fei rou 	肥肉	c=1 d=1 t=5914
+fen 	纷	c=1 d=1 t=2951
+fen keng 	粪坑	c=1 d=1 t=5330
+fen liang 	分量	c=1 d=1 t=1414
+fen pei 	分配	c=1 d=1 t=4468
+fen xiang 	分享	c=2 d=1.12515 t=7415
+fen zhi 	分支	c=1 d=1 t=2719
+feng 	封	c=7 d=1 t=7315
+feng diao 	封掉	c=2 d=1.00005 t=4012
+feng hao 	封号	c=3 d=1.82703 t=4047
+feng jin 	封禁	c=4 d=1.00246 t=5039
+feng le 	疯了	c=1 d=1 t=5879
+feng xian 	风险	c=1 d=1 t=6361
+fu gai 	覆盖	c=2 d=0.278037 t=7415
+fu hao lian jie 	符号链接	c=1 d=0.722527 t=7415
+fu kuan 	付款	c=1 d=1 t=2514
+fu ren 	富人	c=1 d=1 t=4110
+fu wu 	服务	c=1 d=1 t=5009
+fu yan 	敷衍	c=1 d=1 t=6696
+fu yong 	复用	c=2 d=1.6005 t=5267
+fu you 	富有	c=1 d=1 t=5266
+fu ze 	负责	c=1 d=1 t=6997
+ga xiao 	尬笑	c=2 d=1.0118 t=6161
+gai 	改	c=23 d=0.736948 t=7415
+gai 	该	c=11 d=1.68818 t=7415
+gai cheng 	改成	c=4 d=0.942873 t=7415
+gai hui qu 	改回去	c=1 d=0.390628 t=7415
+gai ming 	改名	c=1 d=1 t=1802
+gai yong 	改用	c=1 d=1 t=6687
+gan en 	感恩	c=2 d=1.88692 t=5622
+gan ga 	尴尬	c=1 d=1 t=5369
+gan jin 	赶紧	c=1 d=1 t=2571
+gan jin er 	干劲儿	c=1 d=0.280832 t=7415
+gan jue 	感觉	c=15 d=2.30947 t=7415
+gan sha 	干啥	c=1 d=0.115903 t=7415
+gang gang 	刚刚	c=9 d=1.0488 t=6609
+gang hao 	刚好	c=1 d=1 t=1772
+gang tie xia 	钢铁侠	c=2 d=1.94176 t=6062
+gao 	告	c=1 d=0.110803 t=7415
+gao 	搞	c=17 d=0.649172 t=7415
+gao 	高	c=9 d=0.110251 t=7415
+gao bu ding 	搞不定	c=1 d=0.418952 t=7415
+gao cuo 	搞错	c=2 d=0.148823 t=7415
+gao ding 	搞定	c=2 d=1.99005 t=4222
+gao gao zhuang zhuang 	高高壮壮	c=1 d=1 t=1205
+gao ge 	搞个	c=1 d=1 t=3242
+gao liang 	高亮	c=1 d=0.683861 t=7415
+gao su ta 	告诉他	c=1 d=1 t=6670
+gao xiao 	高效	c=1 d=1 t=5768
+gao xin 	高薪	c=1 d=0.236928 t=7415
+gao yi xia 	搞一下	c=1 d=1 t=5319
+ge 	个	c=26 d=1.98489 t=7415
+ge ge 	哥哥	c=0 d=0.1 t=6832
+ge li 	隔离	c=1 d=1 t=7322
+ge ren 	个人	c=1 d=0.767206 t=7415
+ge shi 	格式	c=2 d=1.99005 t=1463
+ge yue 	个月	c=1 d=0.225373 t=7415
+gei 	给	c=32 d=1.57788 t=7415
+gen 	跟	c=19 d=1.43646 t=7415
+gen ben 	根本	c=3 d=1.00006 t=6449
+gen ju 	根据	c=1 d=1 t=4318
+gen ni 	跟你	c=1 d=0.124307 t=7415
+gen zhe 	跟着	c=1 d=1 t=2535
+geng 	更	c=1 d=1 t=5828
+geng duo 	更多	c=1 d=1 t=5826
+geng hao 	更好	c=1 d=1 t=7266
+geng nian qi 	更年期	c=0 d=0.056836 t=7415
+geng xin 	更新	c=13 d=0.687289 t=7415
+gong gong 	公共	c=1 d=1 t=2320
+gong ji 	攻击	c=4 d=1.00048 t=5444
+gong ji zhe 	攻击者	c=2 d=1.69073 t=4575
+gong ju 	工具	c=2 d=1 t=6565
+gong neng 	功能	c=0 d=0.0410656 t=7415
+gong si 	公司	c=4 d=1 t=5810
+gong wang 	公网	c=2 d=1.99005 t=5793
+gong yue 	公钥	c=1 d=1 t=1841
+gong zhong hao 	公众号	c=1 d=1 t=2631
+gong zi 	工资	c=3 d=0.798516 t=7415
+gong zuo 	工作	c=1 d=0.239309 t=7415
+gou 	狗	c=1 d=1 t=6027
+gou nei 	沟内	c=1 d=1 t=2674
+gou zi 	狗子	c=5 d=1.93976 t=7415
+gou zi 	钩子	c=1 d=0.603506 t=7415
+gu ji 	估计	c=3 d=1.03633 t=6030
+gu shi 	股市	c=1 d=0.579842 t=7415
+gu yi de 	故意地	c=2 d=1.99005 t=5322
+gu zhang 	故障	c=1 d=1 t=1524
+gua 	挂	c=1 d=1 t=5662
+guan 	关	c=2 d=1.98511 t=3811
+guan diao 	关掉	c=1 d=1 t=3629
+guan fang wen dang 	官方文档	c=1 d=1 t=1792
+guan li 	管理	c=1 d=1 t=4709
+guan lian 	关联	c=2 d=1.71177 t=4640
+guan xi 	关系	c=6 d=0.910361 t=7415
+guan zhuang gou 	冠状沟	c=1 d=1 t=6711
+guang zhou nan 	广州南	c=1 d=1 t=2064
+guo 	过	c=8 d=0.1764 t=7415
+guo lai 	过来	c=1 d=1 t=4650
+guo nei 	国内	c=3 d=0.245367 t=7415
+guo qu 	过去	c=2 d=1 t=5517
+guo wai 	国外	c=1 d=0.23457 t=7415
+ha 	哈	c=1 d=1 t=2117
+ha ha 	哈哈	c=14 d=0.559898 t=7415
+ha ha ha ha 	哈哈哈哈	c=3 d=0.416862 t=7415
+ha ha ha ha ha 	哈哈哈哈哈	c=0 d=0.1 t=5412
+ha ha ha ha ha ha 	哈哈哈哈哈哈	c=0 d=0.106895 t=6086
+ha ha ha ha ha ha ha 	哈哈哈哈哈哈哈	c=0 d=0.0174226 t=7415
+ha ha ha ha ha ha ha ha 	哈哈哈哈哈哈哈哈	c=1 d=0.00816756 t=7415
+ha ha ha ha ha ha ha ha ha ha ha 	哈哈哈哈哈哈哈哈哈哈哈	c=1 d=0.0930145 t=7415
+ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha 	哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈	c=1 d=0.082085 t=7415
+ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha 	哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈	c=1 d=1 t=5413
+ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha 	哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈	c=2 d=1.01253 t=6963
+ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha 	哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈	c=1 d=1 t=5414
+ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha 	哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈	c=1 d=1 t=3357
+ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha ha 	哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈	c=2 d=1.99005 t=3358
+hai 	害	c=11 d=4.73468 t=5864
+hai 	还	c=28 d=0.941765 t=7415
+hai dei 	还得	c=4 d=1.00093 t=6196
+hai duo 	还多	c=1 d=0.287941 t=7415
+hai hao 	还好	c=1 d=0.323033 t=7415
+hai mei 	还没	c=1 d=1 t=2163
+hai neng 	还能	c=2 d=0.232236 t=7415
+hai sheng xia 	还剩下	c=1 d=1 t=1610
+hai shi 	还是	c=31 d=1.21152 t=7415
+hai xiang zhe 	还想着	c=1 d=1 t=5619
+hai xing 	还行	c=1 d=1 t=5985
+hai yao 	还要	c=3 d=1.01067 t=6422
+hai you 	还有	c=12 d=0.460704 t=7415
+hai zai 	还在	c=4 d=1 t=7047
+hai zi 	孩子	c=0 d=0.00958472 t=7415
+hai zi dao 	孩子到	c=1 d=0.0963276 t=7415
+han shu 	函数	c=1 d=1 t=3503
+hao 	好	c=31 d=1.16216 t=7415
+hao bu hao 	好不好	c=1 d=1 t=2258
+hao cha 	好茶	c=1 d=1 t=6810
+hao chi 	好吃	c=1 d=1 t=5389
+hao chou 	好丑	c=1 d=1 t=6025
+hao de 	好的	c=2 d=1 t=7373
+hao dian de 	好点的	c=1 d=1 t=7259
+hao duo nian 	好多年	c=1 d=1 t=4827
+hao gui 	好贵	c=3 d=1.12749 t=6291
+hao hao chi 	好好吃	c=2 d=1.00002 t=7042
+hao hao shui jiao 	好好睡觉	c=1 d=1 t=5921
+hao he 	好喝	c=4 d=1.17726 t=6722
+hao kan 	好看	c=1 d=0.0267135 t=7415
+hao kan dian 	好看点	c=0 d=0.0082085 t=7415
+hao kan duo 	好看多	c=1 d=0.268474 t=7415
+hao ke ai 	好可爱	c=1 d=1 t=6222
+hao kuai 	好快	c=1 d=1 t=4509
+hao li hai 	好厉害	c=3 d=0.205975 t=7415
+hao nan kan 	好难看	c=1 d=0.470011 t=7415
+hao ren hao shi 	好人好事	c=1 d=1 t=5325
+hao se 	好色	c=1 d=1 t=7168
+hao shuang 	好爽	c=1 d=1 t=6231
+hao shuo 	好说	c=1 d=1 t=1239
+hao xiang 	好像	c=13 d=1.58427 t=7415
+hao xiang 	好想	c=6 d=2.14672 t=7379
+hao xiao 	好笑	c=0 d=0.1 t=5360
+hao yan shu 	好眼熟	c=1 d=1 t=5346
+hao you ren 	好诱人	c=1 d=1 t=1972
+hao yuan 	好远	c=1 d=1 t=1412
+he 	和	c=17 d=0.833166 t=7415
+he 	喝	c=6 d=1.24351 t=6580
+he bing 	合并	c=4 d=1 t=6205
+he he 	呵呵	c=1 d=0.557106 t=7415
+he xie 	和谐	c=1 d=1 t=6796
+he xin 	核心	c=1 d=1 t=5710
+he yin liao 	喝饮料	c=1 d=1 t=6158
+hei cu li 	黑醋栗	c=1 d=1 t=6038
+hen 	很	c=3 d=1.18731 t=7331
+hen bang 	很棒	c=1 d=0.264477 t=7415
+hen chan 	很馋	c=1 d=1 t=5904
+hen duo 	很多	c=3 d=1 t=6455
+hen duo ci 	很多次	c=1 d=0.970446 t=7415
+hen fang bian 	很方便	c=1 d=1 t=2045
+hen gao 	很高	c=1 d=1 t=1815
+hen hao 	很好	c=1 d=1 t=2620
+hen nan 	很难	c=2 d=1 t=5233
+hen qiang 	很强	c=1 d=0.240508 t=7415
+hen rong yi 	很容易	c=1 d=1 t=6892
+hen shang xin 	很伤心	c=1 d=0.13068 t=7415
+hen shuang 	很爽	c=1 d=1 t=4995
+hen xiang 	很像	c=2 d=1 t=6409
+heng 	哼	c=2 d=0.0784731 t=7415
+hou duan 	后端	c=1 d=1 t=4037
+hou guo 	后果	c=1 d=1 t=3486
+hou lai 	后来	c=1 d=1 t=5912
+hou mian 	后面	c=2 d=1.00163 t=6756
+hou tai 	后台	c=2 d=1 t=6544
+hou xuan ci 	候选词	c=1 d=0.357007 t=7415
+hou xuan xiang 	候选项	c=1 d=0.479505 t=7415
+hua 	化	c=2 d=1.0099 t=6081
+hua 	话	c=13 d=2.58869 t=7415
+hua bing 	滑冰	c=1 d=0.375311 t=7415
+hua bing 	画饼	c=1 d=0.377192 t=7415
+hua jiang 	花江	c=1 d=1 t=5909
+hua shuo 	话说	c=2 d=1 t=6840
+hua yu quan 	话语权	c=1 d=0.414783 t=7415
+huai 	坏	c=1 d=1 t=5356
+huai yi 	怀疑	c=1 d=1 t=5816
+huan 	换	c=7 d=0.171187 t=7415
+huan cheng 	换乘	c=1 d=1 t=2066
+huan cun 	缓存	c=1 d=1 t=3402
+huan hang 	换行	c=4 d=1.22756 t=2615
+huan qian 	还钱	c=1 d=1 t=1727
+huan xing 	唤醒	c=1 d=1 t=7145
+huan yuan 	还原	c=1 d=1 t=7364
+huang shu lang 	黄鼠狼	c=0 d=0.032628 t=7415
+huang shu lang de 	黄鼠狼的	c=1 d=0.327915 t=7415
+hui 	会	c=23 d=0.894036 t=7415
+hui 	回	c=10 d=1.86833 t=7240
+hui bei 	会被	c=1 d=1 t=4359
+hui bu hui 	会不会	c=1 d=1 t=2343
+hui fu 	回复	c=27 d=1.80044 t=7196
+hui fu 	恢复	c=3 d=1 t=6675
+hui guo 	回国	c=1 d=1 t=6286
+hui jia 	回家	c=1 d=1 t=1335
+hui lai 	回来	c=1 d=1 t=7228
+hui qu 	回去	c=3 d=1.00004 t=6326
+hui shi 	会使	c=1 d=1 t=4042
+hui shi 	回事	c=1 d=1 t=4043
+hui xiang 	回想	c=1 d=0.501576 t=7415
+hun shu 	混输	c=1 d=0.514274 t=7415
+huo er 	活儿	c=1 d=1 t=6808
+huo zhe 	或者	c=4 d=1.66909 t=7003
+ji 	级	c=0 d=0.1 t=4429
+ji ba 	鸡巴	c=1 d=0.704688 t=7415
+ji chang 	机场	c=1 d=1 t=7070
+ji cheng 	继承	c=1 d=1 t=4619
+ji de 	记得	c=10 d=0.899554 t=7415
+ji ge 	几个	c=5 d=1.07137 t=7076
+ji hua 	计划	c=1 d=1 t=1644
+ji hui 	机会	c=2 d=1 t=5654
+ji jiao 	计较	c=1 d=1 t=5692
+ji lu 	记录	c=1 d=1 t=2579
+ji qi 	机器	c=4 d=0.284678 t=7415
+ji qi 	极其	c=1 d=0.265803 t=7415
+ji qi ren 	机器人	c=1 d=1 t=1048
+ji qian wan 	几千万	c=1 d=1 t=5203
+ji xu 	继续	c=4 d=1.00005 t=6574
+ji you 	基友	c=1 d=1 t=6851
+ji you 	既有	c=1 d=1 t=6850
+jia 	假	c=2 d=1.13199 t=6006
+jia 	加	c=13 d=0.709176 t=7415
+jia 	家	c=3 d=0.392871 t=7415
+jia ke 	加壳	c=1 d=1 t=1800
+jia mi 	加密	c=2 d=1 t=4522
+jia ru 	加入	c=3 d=0.680451 t=7415
+jia shang le 	加上了	c=1 d=0.980199 t=7415
+jia she 	假设	c=1 d=1 t=4344
+jia su 	加速	c=1 d=1 t=1989
+jia xin 	加薪	c=1 d=0.107528 t=7415
+jia you 	加油	c=1 d=1 t=4073
+jia yuan 	家园	c=1 d=1 t=4072
+jian 	建	c=1 d=1 t=2241
+jian biao 	建表	c=1 d=1 t=3941
+jian dan 	简单	c=3 d=1.0002 t=5829
+jian ju 	间距	c=2 d=0.697676 t=7415
+jian shi 	监视	c=1 d=1 t=6071
+jian shi 	见识	c=1 d=1 t=6072
+jian ting 	监听	c=1 d=1 t=6311
+jian yi 	建议	c=1 d=1 t=5944
+jiang 	将	c=1 d=1 t=3470
+jiang 	酱	c=1 d=1.00829 t=5420
+jiang jie 	讲解	c=4 d=0.579842 t=7415
+jiang li 	奖励	c=1 d=1 t=1906
+jiang zi 	酱紫	c=1 d=0.609571 t=7415
+jiao ben 	脚本	c=1 d=1 t=6136
+jiao cheng 	教程	c=1 d=1 t=1232
+jiao gei 	交给	c=1 d=0.427415 t=7415
+jiao qi 	交齐	c=1 d=1 t=1871
+jiao shui 	交税	c=2 d=1.55433 t=1864
+jiao wan 	交完	c=1 d=1 t=1752
+jie 	接	c=2 d=1.04905 t=1649
+jie 	解	c=4 d=3.21068 t=1999
+jie bang 	解绑	c=5 d=3.76912 t=4464
+jie chi 	劫持	c=1 d=1 t=4614
+jie chu 	接触	c=1 d=1 t=6499
+jie chu lai 	接出来	c=1 d=1 t=1930
+jie dian 	节点	c=1 d=1 t=1564
+jie guo 	结果	c=1 d=1 t=6408
+jie jue 	解决	c=2 d=1.77105 t=3569
+jie ru 	接入	c=1 d=1 t=1654
+jie shou 	接受	c=2 d=1.0216 t=6111
+jie shu 	结束	c=1 d=1 t=5401
+jie tu 	截图	c=10 d=1.25162 t=5861
+jie xia lai 	接下来	c=1 d=1 t=1374
+jin 	进	c=1 d=1 t=1047
+jin cheng 	进程	c=3 d=0.444858 t=7415
+jin de qu 	进得去	c=1 d=1 t=2082
+jin ke neng 	尽可能	c=3 d=2.61448 t=5265
+jin kuai 	尽快	c=1 d=1 t=2775
+jin lai 	进来	c=2 d=1.36059 t=2359
+jin mo 	禁摩	c=1 d=1 t=1352
+jin nian 	今年	c=1 d=1 t=3026
+jin tian 	今天	c=7 d=0.918512 t=7415
+jin zao 	尽早	c=1 d=1 t=5497
+jing 	惊	c=6 d=0.26054 t=7415
+jing 	经	c=1 d=0.25924 t=7415
+jing ran 	竟然	c=2 d=1 t=5207
+jiu 	就	c=70 d=2.7997 t=7415
+jiu 	酒	c=1 d=1 t=4069
+jiu shi 	就是	c=38 d=1.40182 t=7415
+jiu suan 	就算	c=1 d=1 t=5525
+ju ge li zi 	举个例子	c=1 d=1 t=4334
+ju jue 	拒绝	c=3 d=2.15291 t=3844
+ju li 	距离	c=1 d=0.810584 t=7415
+jue de 	觉得	c=21 d=1.3186 t=7415
+jue ding 	决定	c=1 d=1 t=1103
+jue se 	角色	c=1 d=1 t=6052
+ka 	卡	c=0 d=0.1 t=1789
+ka fei 	咖啡	c=1 d=1.08511 t=7413
+ka kun nan 	卡困难	c=3 d=1.98607 t=3181
+kai 	开	c=22 d=0.847808 t=7415
+kai fang 	开放	c=4 d=1.00786 t=3614
+kai fang zhe 	开放着	c=1 d=1 t=3494
+kai guan 	开关	c=1 d=1 t=6370
+kai shi 	开始	c=2 d=1 t=6619
+kai xuan 	凯旋	c=2 d=1.44709 t=7216
+kai zhe 	开着	c=2 d=1.03304 t=3092
+kan 	看	c=17 d=1.91712 t=7415
+kan bu dao 	看不到	c=1 d=1 t=3325
+kan dao 	看到	c=10 d=2.21992 t=7389
+kan dao guo 	看到过	c=1 d=1 t=5350
+kan de dao 	看得到	c=1 d=1 t=3346
+kan dong le 	看懂了	c=1 d=1 t=4592
+kan fa 	看法	c=1 d=1 t=6633
+kan kan 	看看	c=67 d=2.11466 t=7415
+kan lai 	看来	c=1 d=1 t=3003
+kan qi lai 	看起来	c=3 d=1.21784 t=3286
+kan qi lai bu xiang 	看起来不像	c=1 d=0.477114 t=7415
+kan zhe 	看着	c=1 d=1 t=1971
+kao 	靠	c=2 d=1 t=6957
+kao lv 	考虑	c=2 d=0.909373 t=7415
+ke 	可	c=2 d=0.778801 t=7415
+ke ji 	柯基	c=1 d=1 t=6088
+ke neng 	可能	c=18 d=0.790571 t=7415
+ke pa 	可怕	c=1 d=0.579505 t=5959
+ke xiong le 	可凶了	c=1 d=1 t=6089
+ke yi 	可以	c=92 d=6.6611 t=7415
+ken ding 	肯定	c=8 d=0.601825 t=7415
+kou huo er 	口活儿	c=1 d=1 t=6805
+kou mao zi 	扣帽子	c=1 d=1 t=5454
+kou zi 	口子	c=1 d=1 t=4772
+ku jiao 	裤脚	c=1 d=0.465334 t=7415
+kua ni 	夸你	c=2 d=1.71892 t=5481
+kuai jie jian 	快捷键	c=1 d=0.453845 t=7415
+kuai qian 	块钱	c=1 d=1 t=7223
+kuai su 	快速	c=1 d=0.174645 t=7415
+kuan 	宽	c=1 d=0.463013 t=7415
+kuang kuang 	框框	c=1 d=0.382893 t=7415
+kun nan 	困难	c=0 d=0.1 t=1789
+la 	啦	c=1 d=0.733447 t=7415
+la 	拉	c=0 d=0.1 t=5931
+la ba ba 	拉㞎㞎	c=1 d=1 t=5931
+la ba ba 	拉粑粑	c=1 d=1 t=5932
+la ji 	垃圾	c=2 d=1.00004 t=4763
+lai 	来	c=21 d=0.83527 t=7415
+lai de 	来的	c=1 d=0.404542 t=7415
+lai ren 	来人	c=1 d=1 t=1858
+lai zhe 	来着	c=6 d=1.28223 t=4325
+lan huo er 	揽活儿	c=1 d=1 t=3283
+lan se 	蓝色	c=2 d=1.54218 t=7415
+lang 	浪	c=0 d=0.1 t=7368
+lang fei 	浪费	c=1 d=1 t=5682
+lao 	老	c=1 d=1 t=5515
+lao ban 	老板	c=1 d=0.106992 t=7415
+lao shi shuo 	老实说	c=1 d=0.151829 t=7415
+lao yuan 	捞缘	c=1 d=1 t=6010
+le 	了	c=267 d=9.08897 t=7415
+lei 	嘞	c=1 d=1 t=5211
+lei si 	类似	c=2 d=1.00052 t=6478
+leng 	冷	c=2 d=1.00015 t=7073
+leng bing bing 	冷冰冰	c=1 d=1 t=7089
+leng si 	冷死	c=1 d=1 t=5307
+li 	里	c=29 d=1.24514 t=7415
+li hai 	厉害	c=2 d=1.71892 t=5482
+li ma 	立马	c=2 d=0.104874 t=7415
+li mian 	里面	c=5 d=0.666977 t=7415
+li shi 	历史	c=2 d=1.00297 t=3745
+lian 	脸	c=1 d=1 t=1867
+lian 	连	c=3 d=1.97045 t=5803
+lian jie 	链接	c=1 d=1 t=5081
+lian mang 	脸盲	c=1 d=1 t=6755
+lian mang 	连忙	c=1 d=1 t=6754
+lian xi 	联系	c=1 d=1 t=5284
+liang ge 	两个	c=4 d=1.00726 t=7044
+liang tiao 	两条	c=1 d=1 t=2289
+liao 	聊	c=1 d=1 t=3319
+lie chu lai 	列出来	c=2 d=1 t=4802
+lin shi 	临时	c=2 d=1.95123 t=5806
+ling wai 	另外	c=11 d=0.740818 t=7415
+liu 	遛	c=1 d=1 t=6021
+liu cheng 	流程	c=1 d=1 t=6180
+liu ge yue 	六个月	c=2 d=1.66663 t=7415
+liu liang 	流量	c=2 d=1.02024 t=3429
+liu zai 	留在	c=0 d=0.1 t=4577
+liu zai le 	留在了	c=1 d=1 t=4578
+liu zhe 	留着	c=1 d=1 t=5775
+lo 	咯	c=1 d=1 t=5559
+lou 	楼	c=1 d=1 t=2087
+lou dong 	漏洞	c=3 d=1.00006 t=5832
+lu 	撸	c=2 d=1.33622 t=6938
+luan qi ba zao 	乱七八糟	c=1 d=1 t=4414
+luo di 	落地	c=3 d=2.73383 t=2785
+lv suo 	律所	c=1 d=1 t=3239
+ma 	吗	c=119 d=3.60133 t=7415
+ma 	嘛	c=2 d=1.14588 t=6453
+ma 	骂	c=1 d=1 t=5192
+ma de 	妈的	c=1 d=1 t=3214
+ma fan 	麻烦	c=2 d=1.00033 t=3938
+ma ma 	妈妈	c=2 d=1.00024 t=7204
+ma ye 	妈耶	c=3 d=1.00004 t=6873
+mai 	买	c=8 d=1.41033 t=7415
+man you 	漫游	c=6 d=4.81155 t=2919
+mang de 	忙得	c=0 d=0.1 t=4070
+mang de mao yan 	忙得冒烟	c=2 d=1.04438 t=4694
+mao bing 	毛病	c=0 d=0.0348192 t=7415
+mao yan 	冒烟	c=0 d=0.1 t=4070
+mei 	没	c=52 d=3.70866 t=7415
+mei ban fa 	没办法	c=4 d=1.00013 t=7357
+mei ci 	每次	c=2 d=1 t=6331
+mei miao 	每秒	c=1 d=1 t=2014
+mei ren 	没人	c=2 d=1 t=5484
+mei sha 	没啥	c=3 d=0.412714 t=7415
+mei shi 	没事	c=4 d=0.477114 t=7415
+mei ti 	媒体	c=1 d=1 t=4127
+mei tian 	每天	c=1 d=1 t=4125
+mei yi kuai 	每一块	c=1 d=1 t=6415
+mei you 	没有	c=44 d=1.23767 t=7415
+mi ma 	密码	c=3 d=1.07929 t=4264
+mian fei 	免费	c=2 d=1.00017 t=4067
+mian shi 	面试	c=1 d=0.514274 t=7415
+miao shu 	描述	c=1 d=1 t=2594
+mie 	咩	c=1 d=1 t=2781
+mie 	灭	c=1 d=1 t=2780
+min gan 	敏感	c=1 d=1 t=6709
+ming hao 	命好	c=1 d=1 t=3598
+ming que 	明确	c=1 d=1 t=4830
+ming tian 	明天	c=4 d=1.01536 t=6727
+ming zi 	名字	c=1 d=1 t=1710
+mo hu 	模糊	c=1 d=1 t=5764
+mo mo 	摸摸	c=1 d=1 t=5018
+mo mo 	默默	c=1 d=1 t=5017
+mo ren 	默认	c=1 d=0.496585 t=7415
+mo xing 	模型	c=2 d=0.431711 t=7415
+mu ban 	模板	c=2 d=1.04307 t=4817
+mu di 	目的	c=1 d=1 t=5604
+mu lu 	目录	c=2 d=0.946227 t=7415
+na 	哪	c=2 d=1.9802 t=5617
+na 	拿	c=3 d=0.224249 t=7415
+na 	那	c=86 d=2.39047 t=7415
+na bian 	那边	c=5 d=0.965605 t=7415
+na bu dei 	那不得	c=2 d=1.25538 t=5519
+na dao 	拿到	c=2 d=1.79852 t=4496
+na ge 	哪个	c=1 d=1 t=2453
+na ge 	那个	c=22 d=2.69398 t=7415
+na hui lai 	拿回来	c=2 d=1.60653 t=4744
+na jia 	那家	c=1 d=1 t=6153
+na ke yi 	那可以	c=1 d=0.481909 t=7415
+na lai 	拿来	c=1 d=1 t=1916
+na li 	哪里	c=7 d=0.848022 t=7415
+na li 	那里	c=1 d=0.400517 t=7415
+na me 	那么	c=3 d=1.41068 t=6175
+na ni 	那你	c=3 d=1.01935 t=7130
+na shi 	那是	c=2 d=0.301194 t=7415
+na shi hou 	那时候	c=2 d=1.00241 t=4797
+na wo 	那我	c=2 d=0.142754 t=7415
+na wo de 	那我的	c=0 d=0.0082085 t=7415
+na wo de hao kan dian 	那我的好看点	c=1 d=0.0824965 t=7415
+na xie 	哪些	c=3 d=1.21869 t=3128
+na xie 	那些	c=3 d=0.737123 t=7415
+na xing 	那行	c=1 d=1 t=6094
+na ye 	那也	c=1 d=0.615697 t=7415
+na you ren 	哪有人	c=1 d=1 t=6790
+na zhong 	那种	c=4 d=0.460704 t=7415
+na zou 	拿走	c=2 d=1.80252 t=1995
+nan 	难	c=1 d=0.0884781 t=7415
+nan guai 	难怪	c=2 d=1 t=6441
+nan peng you 	男朋友	c=3 d=1.1028 t=7248
+nan shou 	难受	c=2 d=1.09619 t=7415
+nan yang 	南洋	c=0 d=0.1 t=7413
+nan yang ka fei 	南洋咖啡	c=1 d=1 t=7414
+nao zi 	脑子	c=3 d=1.04175 t=5313
+ne 	呢	c=50 d=2.48498 t=7415
+nei bu 	内部	c=1 d=1 t=2968
+nei cun 	内存	c=1 d=1 t=5750
+nei rong 	内容	c=1 d=1 t=6681
+nei wang 	内网	c=1 d=1 t=5780
+nei wang chuan tou 	内网穿透	c=1 d=1 t=5839
+nei xin 	内心	c=0 d=0.1 t=2112
+neng 	能	c=13 d=0.22313 t=7415
+neng bi 	能比	c=1 d=1 t=4480
+neng bu neng 	能不能	c=1 d=1 t=3547
+ni 	你	c=167 d=6.26661 t=7415
+ni jia 	你家	c=1 d=1 t=5779
+ni men 	你们	c=4 d=0.969276 t=7415
+nian 	年	c=3 d=1.00361 t=6497
+nian dao 	念叨	c=1 d=1 t=5701
+nian di 	年底	c=1 d=1 t=1749
+nian zhong zong jie 	年终总结	c=1 d=0.479505 t=7415
+niao 	尿	c=1 d=1 t=6939
+ning meng 	柠檬	c=1 d=0.802519 t=7415
+nuan huo 	暖和	c=1 d=1 t=6244
+nv hai 	女孩	c=1 d=1 t=5629
+nv peng you 	女朋友	c=1 d=1 t=1339
+o 	哦	c=32 d=1.25848 t=7415
+ou da 	殴打	c=0 d=0.0215456 t=7415
+ou ge 	讴歌	c=0 d=0.1 t=2112
+pa 	啪	c=1 d=1 t=6791
+pa 	怕	c=3 d=0.14808 t=7415
+pa shang shu 	爬上树	c=1 d=1 t=3854
+pai 	排	c=1 d=1 t=2832
+pai cha 	排查	c=1 d=1 t=2807
+pan duan 	判断	c=1 d=1 t=1713
+pan tao 	蟠桃	c=1 d=1 t=2670
+pao 	跑	c=29 d=1.98652 t=7415
+pao lu 	跑路	c=1 d=0.0987662 t=7415
+pao qi 	抛弃	c=2 d=1.57407 t=4338
+pao qi lai 	跑起来	c=1 d=0.433874 t=7415
+pao wan 	跑完	c=1 d=1 t=3233
+pao wan le 	跑完了	c=1 d=1 t=3260
+pao zai 	泡在	c=1 d=1 t=7317
+pao zai 	跑在	c=1 d=1 t=7318
+pao zhe 	跑着	c=1 d=1 t=2463
+pei 	呸	c=1 d=1 t=1598
+pei 	赔	c=1 d=1 t=5721
+pei ban 	陪伴	c=1 d=0.618783 t=7415
+pei gen 	培根	c=1 d=0.806541 t=7415
+pei he 	配合	c=1 d=1 t=6890
+pei zhi 	配置	c=3 d=0.713192 t=7415
+pei zhi wen jian 	配置文件	c=1 d=0.169483 t=7415
+peng dao 	碰到	c=1 d=1 t=3563
+peng you 	朋友	c=3 d=0.591555 t=7415
+peng you quan 	朋友圈	c=1 d=1 t=1429
+peng yun qi 	碰运气	c=1 d=1 t=1946
+pin yin shu ru fa 	拼音输入法	c=1 d=1 t=2192
+ping shi 	平时	c=1 d=1 t=5675
+po 	坡	c=5 d=1 t=7241
+po jie 	破解	c=2 d=1.93239 t=1990
+pu 	噗	c=1 d=1 t=6045
+qi bu shi 	岂不是	c=3 d=1 t=4666
+qi cao 	起草	c=1 d=1 t=6665
+qi dong 	启动	c=1 d=1 t=7030
+qi guai 	奇怪	c=6 d=0.394554 t=7415
+qi lai 	起来	c=1 d=1.0667 t=2976
+qi pa 	奇葩	c=1 d=1 t=7135
+qi pao shui 	气泡水	c=1 d=1 t=5966
+qi shi 	其实	c=4 d=0.970446 t=7415
+qi ta 	其他	c=9 d=0.440432 t=7415
+qi ta ren 	其他人	c=3 d=0.140858 t=7415
+qi yu 	其余	c=2 d=1.02746 t=2397
+qian 	前	c=1 d=0.729789 t=7415
+qian 	钱	c=4 d=1.57658 t=7415
+qian duo 	钱多	c=1 d=1 t=3006
+qian fa 	签发	c=1 d=1 t=4346
+qian mian 	前面	c=1 d=1 t=4939
+qian se 	浅色	c=1 d=0.438235 t=7415
+qian yi 	迁移	c=1 d=1 t=5498
+qian zheng 	签证	c=1 d=1 t=2696
+qie 	切	c=1 d=1 t=1740
+qie huan 	切换	c=1 d=0.433874 t=7415
+qing 	请	c=8 d=1.11337 t=7046
+qing chu 	清除	c=1 d=1 t=5130
+qing diao 	情调	c=1 d=1 t=6603
+qing diao 	清掉	c=1 d=1 t=6604
+qing kuang 	情况	c=5 d=1.02853 t=5856
+qing li 	清理	c=7 d=1.79535 t=6655
+qing qiu 	请求	c=1 d=1 t=5046
+qing ta 	请他	c=2 d=1.02375 t=6342
+qing wen 	请问	c=1 d=1 t=3858
+qiu qiu 	求求	c=2 d=0.484786 t=7415
+qiu qiu ni 	求求你	c=1 d=1 t=5668
+qu 	去	c=26 d=1.56355 t=7415
+qu bie 	区别	c=1 d=1 t=5889
+qu dao 	渠道	c=1 d=1 t=6847
+qu diao 	去掉	c=1 d=0.364219 t=7415
+qu qun 	蛆群	c=1 d=1 t=5336
+quan bu 	全部	c=6 d=1.98511 t=6685
+quan xian 	权限	c=7 d=2.35439 t=3462
+que ding 	确定	c=3 d=0.0939493 t=7415
+que ren 	确认	c=2 d=1 t=6594
+que shi 	确实	c=8 d=0.66365 t=7415
+qun 	群	c=0 d=0.1 t=3317
+qun ba liao 	群罢了	c=1 d=1 t=3318
+qun liao 	群聊	c=1 d=1 t=3265
+ran hou 	然后	c=35 d=0.683861 t=7415
+rang 	让	c=4 d=0.628135 t=7415
+re 	惹	c=1 d=1 t=6034
+re 	热	c=1 d=1 t=1645
+re dian 	热点	c=1 d=1 t=5804
+re re 	热热	c=1 d=0.927743 t=7415
+ren 	人	c=6 d=1.00001 t=5844
+ren de chu 	认得出	c=1 d=1 t=6714
+ren gong 	人工	c=2 d=1 t=5873
+ren he 	任何	c=1 d=1 t=3382
+ren ling 	认领	c=1 d=1 t=3381
+ren shao 	人少	c=1 d=1 t=3005
+ren wei 	认为	c=1 d=1 t=6447
+ren zhen lian 	认真练	c=1 d=1 t=1866
+ren zhu 	忍住	c=1 d=1 t=4844
+reng gei 	扔给	c=2 d=1 t=4589
+reng zi 	仍字	c=1 d=1 t=5019
+reng zi 	扔子	c=1 d=1 t=5020
+rong qi 	容器	c=1 d=1 t=2613
+rong zi 	融资	c=1 d=0.814647 t=7415
+ru guo 	如果	c=10 d=0.802519 t=7415
+ru qin 	入侵	c=2 d=1.02788 t=3682
+run 	润	c=1 d=1 t=5900
+ruo dian 	弱点	c=1 d=1 t=1980
+san bei 	三倍	c=1 d=1 t=7398
+san ge 	三个	c=4 d=2.96132 t=5550
+sao 	扫	c=5 d=1.0001 t=4901
+sao 	骚	c=1 d=1 t=7113
+sao chu lai 	扫出来	c=1 d=1 t=2995
+sha 	啥	c=19 d=1.13283 t=7415
+sha de 	啥的	c=1 d=1 t=4958
+sha diao 	杀掉	c=2 d=1.99501 t=1044
+sha le 	傻了	c=1 d=1 t=6529
+sha shi hou 	啥时候	c=2 d=1.00002 t=4219
+sha wan yi er 	啥玩意儿	c=1 d=1 t=4606
+sha yong 	啥用	c=1 d=1 t=1366
+shai cha 	筛查	c=2 d=1.99501 t=1822
+shai zi 	筛子	c=1 d=1 t=3578
+shan chu 	删除	c=2 d=1.96561 t=6488
+shan diao 	删掉	c=2 d=1 t=7123
+shang 	上	c=18 d=1.11581 t=7415
+shang ci 	上次	c=3 d=0.416862 t=7415
+shang mian 	上面	c=2 d=0.286505 t=7415
+shang qu 	上去	c=2 d=0.865022 t=7415
+shang wu 	上午	c=1 d=1 t=6728
+shang xia 	上下	c=2 d=0.358908 t=7415
+shang xian 	上线	c=1 d=1 t=2936
+shang xin 	伤心	c=1 d=0.529935 t=7415
+shang yi 	上亿	c=1 d=1 t=5245
+shang zhou 	上周	c=1 d=0.0816756 t=7415
+shao 	少	c=2 d=1 t=5773
+shao 	烧	c=3 d=0.843665 t=7415
+shao chi 	少吃	c=1 d=1 t=6156
+shao qian 	烧钱	c=1 d=0.869358 t=7415
+she 	射	c=1 d=1 t=6948
+she ji 	设计	c=3 d=2.59958 t=6480
+she wen 	舌吻	c=1 d=1 t=6951
+she zhi 	设置	c=2 d=1.77105 t=2219
+shei 	谁	c=5 d=1.08419 t=7091
+shen 	神	c=1 d=1 t=5998
+shen fen 	身份	c=1 d=1 t=4116
+shen me 	什么	c=74 d=1.82298 t=7415
+shen tou 	渗透	c=3 d=2.33745 t=2578
+shen tou ce shi 	渗透测试	c=1 d=1 t=2928
+shen zhen 	深圳	c=2 d=1.97531 t=5215
+shen zhi 	甚至	c=1 d=1 t=1803
+sheng cheng 	生成	c=3 d=0.470011 t=7415
+sheng cheng liang 	生成量	c=1 d=1 t=4293
+sheng xia 	剩下	c=1 d=1 t=2388
+sheng yu 	剩余	c=1 d=0.831104 t=7415
+shi 	事	c=1 d=1 t=3383
+shi 	是	c=180 d=6.49866 t=7415
+shi ba 	是吧	c=1 d=1 t=3621
+shi bu shi 	是不是	c=17 d=2.43791 t=7415
+shi ce 	实测	c=1 d=1 t=4478
+shi dian 	十点	c=1 d=1 t=6729
+shi er 	十二	c=0 d=0.1 t=5982
+shi er di 	十二滴	c=1 d=1 t=5983
+shi fou 	是否	c=1 d=1 t=7011
+shi ge 	十个	c=1 d=1 t=5250
+shi ge 	是个	c=1 d=1 t=5249
+shi hou 	时候	c=21 d=0.555802 t=7415
+shi ji 	实际	c=1 d=1 t=7393
+shi ji nian 	十几年	c=1 d=1 t=1926
+shi jian 	时间	c=1 d=1 t=6662
+shi le yi xia 	试了一下	c=1 d=1 t=2189
+shi nian 	十年	c=1 d=1 t=6854
+shi o 	是哦	c=0 d=0.1 t=4429
+shi o ji 	是哦级	c=1 d=1 t=4430
+shi pan 	实盘	c=1 d=1 t=7079
+shi pin 	视频	c=1 d=1 t=6229
+shi qing 	事情	c=8 d=0.261846 t=7415
+shi qu 	市区	c=1 d=1 t=2257
+shi shi 	事实	c=1 d=1 t=3327
+shi shi 	试试	c=4 d=1.00023 t=5411
+shi xia 	试下	c=0 d=0.1 t=4019
+shi xia ni 	试下你	c=1 d=1 t=4020
+shi xian 	实现	c=3 d=1.00001 t=6466
+shi yi dian 	十一点	c=1 d=1 t=6029
+shi yong lv 	使用率	c=1 d=1 t=1814
+shi zai 	实在	c=1 d=1 t=4528
+shou 	手	c=10 d=0.274435 t=7415
+shou dong 	手动	c=1 d=1 t=3648
+shou duan 	手段	c=1 d=1 t=7328
+shou huo er 	收活儿	c=1 d=1 t=6806
+shou ji 	手机	c=2 d=1.72979 t=4431
+shou ji hao 	手机号	c=5 d=1.42522 t=4626
+shou kuan 	收款	c=1 d=1 t=2423
+shou qian 	售前	c=1 d=1 t=4610
+shou qian 	收钱	c=1 d=1 t=4611
+shou xian 	首先	c=1 d=1 t=7407
+shou xie 	手写	c=1 d=1 t=4799
+shou yi 	收益	c=1 d=1 t=5240
+shu 	树	c=3 d=1.79847 t=6339
+shu cuo 	输错	c=2 d=1.89583 t=6186
+shu fu 	舒服	c=1 d=1 t=5924
+shu ju 	数据	c=4 d=1.37278 t=4033
+shu ju ku 	数据库	c=2 d=1 t=7031
+shu mei pai 	树莓派	c=1 d=1 t=7320
+shu ru 	输入	c=10 d=1.65275 t=7415
+shu ru fa 	输入法	c=2 d=0.909373 t=7415
+shu shi 	属实	c=1 d=1 t=7012
+shu xu guan 	鼠须管	c=14 d=2.42956 t=7415
+shu zi 	数字	c=1 d=1 t=7050
+shu zu 	数组	c=1 d=1 t=6304
+shua ka 	刷卡	c=1 d=1 t=1668
+shua xin 	刷新	c=1 d=1 t=1621
+shuai 	摔	c=3 d=2.90722 t=5725
+shuang guan 	双关	c=2 d=1.96079 t=5989
+shui 	税	c=2 d=1.9802 t=1762
+shui qian 	睡前	c=1 d=1 t=5923
+shun de 	顺德	c=1 d=1 t=2070
+shuo 	说	c=57 d=1.72371 t=7415
+shuo bai 	说白	c=1 d=1 t=4759
+shuo bu guo qu 	说不过去	c=1 d=1 t=2907
+shuo guo 	说过	c=1 d=1 t=2292
+shuo hua 	说话	c=1 d=1 t=5633
+shuo ming 	说明	c=2 d=0.186374 t=7415
+si 	死	c=2 d=1 t=6065
+si dian 	四点	c=1 d=1 t=6117
+si ge yue 	四个月	c=3 d=2.90823 t=5996
+si kao 	思考	c=4 d=0.759572 t=7415
+si yao 	私钥	c=1 d=1 t=1850
+si yue 	四月	c=1 d=1 t=1849
+song 	送	c=1 d=1 t=5703
+song ya hu 	松雅湖	c=1 d=1 t=6018
+sou 	搜	c=14 d=1.58998 t=7415
+sou suo 	搜索	c=3 d=1 t=5765
+su du 	速度	c=1 d=1 t=5972
+su qiu 	诉求	c=1 d=1 t=5895
+su yi 	素以	c=1 d=0.748264 t=7415
+suan 	算	c=10 d=1.85294 t=7415
+suan fa 	算法	c=2 d=1.86502 t=1986
+suan li 	算力	c=3 d=2.03667 t=2009
+sui bian 	随便	c=3 d=1.01281 t=5564
+sui o yi 	虽哦亿	c=1 d=1 t=3172
+sui sui bian bian 	随随便便	c=1 d=1 t=1166
+suo 	所	c=1 d=1 t=2562
+suo 	锁	c=1 d=1 t=5118
+suo yi 	所以	c=21 d=1.2332 t=7415
+suo you 	所有	c=1 d=1 t=5124
+ta 	他	c=44 d=1.87056 t=7415
+ta 	她	c=10 d=1.7992 t=5377
+ta 	它	c=2 d=1.93707 t=2511
+ta de 	他的	c=1 d=1 t=5673
+ta men 	他们	c=10 d=0.343009 t=7415
+ta shi 	他是	c=0 d=0.0802519 t=7415
+ta shi shuo 	他是说	c=1 d=0.806541 t=7415
+tai 	太	c=5 d=1.02946 t=7212
+tai chang 	太长	c=1 d=0.349938 t=7415
+tai da 	太大	c=2 d=1.75639 t=7415
+tai duo 	太多	c=2 d=1 t=6510
+tai duo le 	太多了	c=1 d=1 t=5846
+tai gao le 	太高了	c=1 d=0.085435 t=7415
+tan 	弹	c=1 d=1 t=7281
+tang li 	汤里	c=1 d=1 t=4926
+tang ni 	汤尼	c=1 d=1 t=6056
+tao 	套	c=1 d=1 t=4940
+tao guo 	逃过	c=0 d=0.1 t=2670
+tao guo qu 	逃过去	c=1 d=1 t=2671
+tao lun 	讨论	c=1 d=1 t=4788
+tao yan 	讨厌	c=1 d=1 t=6061
+te bie hao 	特别好	c=1 d=1 t=5241
+te bie shi 	特别是	c=1 d=0.279431 t=7415
+te shu 	特殊	c=1 d=1 t=5157
+ti 	提	c=4 d=1.85672 t=5516
+ti dao 	提到	c=1 d=1 t=1122
+ti mu 	题目	c=4 d=2.05164 t=2248
+ti qian 	提前	c=1 d=1 t=2735
+ti shi 	提示	c=1 d=1 t=6099
+ti xing 	提醒	c=1 d=1 t=1099
+ti yi zui 	提一嘴	c=1 d=1 t=5520
+tian 	天	c=1 d=1 t=1921
+tian jia 	添加	c=1 d=0.900325 t=7415
+tian tian 	天天	c=0 d=0.1 t=7368
+tian tian 	舔舔	c=1 d=1 t=6707
+tian tian lang 	天天浪	c=1 d=1 t=7369
+tiao zheng 	调整	c=3 d=0.472367 t=7415
+ting 	听	c=1 d=1 t=5672
+ting 	挺	c=1 d=1 t=5988
+ting diao 	停掉	c=1 d=1.06561 t=1017
+ting diao ba 	停掉吧	c=1 d=1 t=1018
+ting fu 	停服	c=1 d=1 t=3434
+ting hao 	挺好	c=1 d=1 t=6636
+tong bu 	同步	c=6 d=0.839457 t=7415
+tong guo 	通过	c=5 d=1.00026 t=6401
+tong shi 	同时	c=2 d=1 t=6944
+tong yang 	同样	c=2 d=0.847894 t=7415
+tou 	头	c=0 d=0.1 t=6844
+tou fang 	投放	c=0 d=0.1 t=6845
+tou fang guo 	头放过	c=1 d=1 t=6845
+tou fang guo 	投放过	c=1 d=1 t=6846
+tou kan 	偷看	c=1 d=0.0792617 t=7415
+tou kui 	偷窥	c=1 d=1 t=1424
+tou kui 	头盔	c=1 d=1 t=1422
+tou su 	投诉	c=2 d=1.97531 t=1220
+tou tou 	偷偷	c=1 d=1 t=6133
+tou zou 	偷走	c=1 d=1 t=1846
+tu cao 	吐槽	c=3 d=1.78342 t=4826
+tu pian 	图片	c=1 d=1 t=1462
+tu ran 	突然	c=5 d=1.74822 t=5338
+tui 	推	c=2 d=1.87372 t=5375
+tui 	退	c=1 d=1 t=7233
+tui diao 	推掉	c=1 d=1 t=5669
+tui jian 	推荐	c=1 d=1 t=7219
+tui kuan 	退款	c=1 d=1 t=7142
+tun diao 	吞掉	c=1 d=1 t=1275
+tuo bei 	驼背	c=1 d=1 t=3058
+tuo guan 	托管	c=1 d=1 t=5977
+tuo ni 	托尼	c=1 d=1 t=4257
+wa 	哇	c=8 d=0.852144 t=7415
+wa la 	哇啦	c=2 d=1.99501 t=4930
+wa lao 	哇劳	c=2 d=1.00016 t=6284
+wa lao ei 	哇劳诶	c=1 d=1 t=2880
+wai bian kuang 	外边框	c=1 d=0.343009 t=7415
+wai bu 	外部	c=1 d=1 t=5107
+wai guan 	外观	c=1 d=0.677057 t=7415
+wai kuang 	外框	c=1 d=0.690734 t=7415
+wai mian 	外面	c=7 d=2.32452 t=7154
+wan 	玩	c=2 d=0.694197 t=7415
+wan bao 	晚报	c=0 d=0.1 t=5954
+wan bao da dao 	晚报达到	c=1 d=1 t=5955
+wan dian 	晚点	c=1 d=1 t=4193
+wan du zi 	完犊子	c=1 d=1 t=4584
+wan fan 	晚饭	c=1 d=1 t=7041
+wan le 	完了	c=1 d=1 t=2937
+wan quan 	完全	c=1 d=1 t=1719
+wan shan 	完善	c=1 d=1 t=4139
+wan shang 	晚上	c=3 d=1.17999 t=6225
+wan yi er 	玩意儿	c=3 d=1 t=6746
+wan zhe xie 	玩这些	c=1 d=1 t=1343
+wang ji 	忘记	c=2 d=1 t=7039
+wang luo 	网络	c=1 d=1 t=7324
+wang shang 	网上	c=1 d=1 t=1228
+wang xia 	往下	c=1 d=1 t=6487
+wang ye 	网页	c=1 d=1 t=1615
+wei 	为	c=1 d=1 t=4833
+wei 	危	c=2 d=1 t=4832
+wei bi 	未必	c=1 d=1 t=5542
+wei hu 	维护	c=1 d=1 t=5753
+wei shen me 	为什么	c=19 d=0.895834 t=7415
+wei xin 	微信	c=1 d=1 t=2640
+wei yi 	卫衣	c=1 d=0.425283 t=7415
+wei yu 	微雨	c=1 d=1 t=1860
+wen 	问	c=6 d=1.13678 t=7180
+wen dang 	文档	c=5 d=0.180866 t=7415
+wen ge 	文革	c=1 d=1 t=5315
+wen hao 	问号	c=2 d=1.00064 t=6797
+wen hua 	文化	c=1 d=1 t=5326
+wen jian 	文件	c=4 d=1.1678 t=6653
+wen jian xi tong 	文件系统	c=1 d=1 t=6464
+wen nuan 	温暖	c=2 d=0.612626 t=7415
+wen ti 	问题	c=41 d=0.727187 t=7415
+wo 	我	c=241 d=12.0524 t=7415
+wo 	窝	c=1 d=1 t=6954
+wo de 	我的	c=2 d=0.261846 t=7415
+wo kao 	我靠	c=4 d=0.565525 t=7415
+wo men 	我们	c=43 d=0.362402 t=7415
+wo ye 	我也	c=1 d=1 t=6798
+wo zhi dao 	我知道	c=1 d=0.615697 t=7415
+wu fa 	无法	c=2 d=0.927743 t=7415
+wu li 	屋里	c=1 d=1 t=6246
+wu song 	雾凇	c=1 d=0.585669 t=7415
+wu ye 	五页	c=1 d=1 t=5473
+wu yu 	无语	c=1 d=1 t=2922
+xi huan 	喜欢	c=3 d=1.97045 t=6055
+xi tong 	系统	c=5 d=1.00018 t=6427
+xi wang 	希望	c=2 d=1.19889 t=6680
+xi xi xi 	嘻嘻嘻	c=2 d=0.379083 t=7415
+xi zao 	洗澡	c=4 d=2.99287 t=7178
+xia 	下	c=4 d=1.09684 t=4600
+xia ci 	下次	c=4 d=1.00003 t=6716
+xia da xue 	下大雪	c=1 d=1 t=6240
+xia lai 	下来	c=1 d=1 t=4851
+xia liao 	下料	c=0 d=0.1 t=7405
+xia liao bu gou hen 	下料不够狠	c=1 d=1 t=7406
+xia mian 	下面	c=2 d=0.283654 t=7415
+xia wu 	下午	c=1 d=1 t=7200
+xia yi bu 	下一步	c=1 d=1 t=1277
+xia yi ci 	下一次	c=1 d=1 t=1861
+xian 	先	c=19 d=1.35501 t=6909
+xian cheng 	现成	c=2 d=1.40454 t=6744
+xian jin 	现金	c=2 d=1.96079 t=1601
+xian liu 	限流	c=1 d=1 t=1629
+xian shi qi 	显示器	c=2 d=1.91851 t=7225
+xian you 	现有	c=2 d=1.96079 t=3856
+xian zai 	现在	c=43 d=1.79455 t=7415
+xian zhi 	限制	c=1 d=1 t=1589
+xiang 	像	c=5 d=1.00457 t=6540
+xiang 	想	c=11 d=1.6223 t=7415
+xiang dang yu 	相当于	c=4 d=1.74467 t=6426
+xiang dao 	想到	c=1 d=1 t=4388
+xiang guan 	相关	c=1 d=1 t=5127
+xiang mu 	项目	c=1 d=1 t=3032
+xiang ni 	向你	c=1 d=1 t=4543
+xiang qi 	想起	c=1 d=1 t=5417
+xiang rang 	想让	c=1 d=1 t=6541
+xiang tong 	相通	c=1 d=1 t=6459
+xiang xi 	详细	c=1 d=1 t=6700
+xiang xiang 	想想	c=1 d=0.348192 t=7415
+xiang xiang 	想象	c=1 d=1 t=5234
+xiang zhang lu 	香樟路	c=1 d=1 t=6519
+xiang zuo 	想做	c=1 d=1 t=3990
+xiao 	孝	c=2 d=1.99005 t=5450
+xiao cheng xu 	小程序	c=1 d=1 t=2633
+xiao guo 	效果	c=1 d=1 t=6861
+xiao hao 	消耗	c=1 d=1 t=1028
+xiao le 	笑了	c=0 d=0.1 t=1087
+xiao le yi ci 	笑了一次	c=1 d=1 t=1088
+xiao lin ge 	小林哥	c=1 d=1 t=6288
+xiao luo bo te tang ni 	小罗伯特唐尼	c=2 d=1.95123 t=6067
+xiao mi 	小米	c=1 d=1 t=7268
+xiao shi 	小时	c=2 d=1.69768 t=7149
+xiao si wo le 	笑死我了	c=4 d=0.51786 t=7415
+xiao xi 	消息	c=8 d=1.02959 t=4819
+xie 	些	c=4 d=1.00086 t=5184
+xie 	写	c=4 d=1.67764 t=5263
+xie lou 	泄露	c=2 d=1.02872 t=2813
+xie xie 	谢谢	c=1 d=1 t=3170
+xie xin 	写信	c=1 d=1 t=5941
+xin 	新	c=4 d=1.00708 t=6252
+xin ci 	新词	c=4 d=3.68124 t=6434
+xin de 	新的	c=8 d=0.985112 t=7415
+xin hang 	新航	c=2 d=1.80654 t=4107
+xin hao 	信号	c=2 d=1.76721 t=2677
+xin ku 	辛苦	c=1 d=1 t=5385
+xin xi 	信息	c=1 d=1 t=1177
+xin xiao xi 	新消息	c=1 d=1 t=3321
+xin xin xiang rong 	欣欣向荣	c=1 d=0.591555 t=7415
+xin zhu ce 	新注册	c=2 d=1.00049 t=3678
+xing 	行	c=7 d=1.71654 t=6624
+xing ba 	行吧	c=1 d=0.980199 t=7415
+xing jiao 	性交	c=3 d=2.47656 t=1877
+xing neng 	性能	c=1 d=1 t=6504
+xing wei 	行为	c=1 d=1 t=3925
+xing yun er 	幸运儿	c=1 d=1 t=1997
+xiong le 	凶了	c=0 d=0.1 t=6088
+xiu 	修	c=5 d=1.00499 t=7156
+xu ei xia 	许欸下	c=-1 d=0.390628 t=7415
+xu jia de 	虚假的	c=1 d=1 t=5323
+xu qiu 	需求	c=1 d=1 t=3559
+xu yao 	需要	c=20 d=2.24345 t=7299
+xu yuan 	许愿	c=2 d=0.679531 t=7415
+xu yuan ji 	许愿机	c=1 d=0.29671 t=7415
+xuan 	选	c=1 d=1 t=4179
+xuan yao 	炫耀	c=1 d=0.218712 t=7415
+xue 	学	c=2 d=1.39063 t=5819
+xue xi 	学习	c=2 d=1.84366 t=6430
+xue xi le 	学习了	c=1 d=0.315058 t=7415
+ya 	呀	c=9 d=0.927774 t=7415
+yan se 	颜色	c=4 d=1.00002 t=7229
+yan shen 	延伸	c=1 d=0.348192 t=7415
+yan zheng 	验证	c=8 d=1.00022 t=6647
+yan zhong 	严重	c=1 d=1 t=2797
+yang 	羊	c=0 d=0.1 t=5915
+yang dan dan 	羊蛋蛋	c=1 d=1 t=5916
+yang rou 	羊肉	c=1 d=1 t=6113
+yang zi 	样子	c=3 d=0.694817 t=7415
+yao 	要	c=45 d=2.80614 t=7415
+yao bu 	要不	c=3 d=0.360595 t=7415
+yao bu yao 	要不要	c=1 d=1 t=1042
+yao e zi 	幺蛾子	c=2 d=1.00664 t=6856
+yao ni 	要你	c=2 d=1 t=5386
+yao qiu 	要求	c=1 d=1 t=1785
+yao shi 	要是	c=2 d=0.460704 t=7415
+ye 	也	c=72 d=3.13428 t=7415
+ye bu hao 	也不好	c=1 d=0.582748 t=7415
+ye bu hui 	也不会	c=1 d=0.511709 t=7415
+ye bu shi 	也不是	c=1 d=1 t=5758
+ye bu suan 	也不算	c=1 d=1 t=2821
+ye bu yong 	也不用	c=2 d=1.00002 t=6697
+ye bu zhi dao 	也不知道	c=1 d=0.516851 t=7415
+ye gou 	也够	c=0 d=0.1 t=2689
+ye gou le 	也够了	c=1 d=1 t=2690
+ye hao 	也好	c=1 d=1 t=3610
+ye hen 	也很	c=0 d=0.1 t=5959
+ye hen ke pa 	也很可怕	c=1 d=1 t=5960
+ye mei 	也没	c=0 d=0.0348192 t=7415
+ye mei mao bing 	也没毛病	c=1 d=0.349938 t=7415
+ye mei sha 	也没啥	c=1 d=1 t=7374
+ye mian 	页面	c=1 d=1 t=1619
+ye shi 	也是	c=10 d=0.843665 t=7415
+ye ting hao 	也挺好	c=2 d=1.00021 t=7385
+ye yao 	也要	c=2 d=1.00041 t=3699
+ye you yi xie 	也有一些	c=1 d=1 t=1998
+yi 	亿	c=3 d=1.89583 t=5231
+yi ban 	一般	c=1 d=1 t=4636
+yi ceng 	一层	c=2 d=1.99501 t=6486
+yi ci 	一次	c=13 d=1.20525 t=7415
+yi ci xing 	一次性	c=2 d=1.53526 t=1870
+yi dian 	一点	c=1 d=1 t=5925
+yi duan 	一段	c=1 d=1 t=6661
+yi fa 	一发	c=1 d=1 t=6230
+yi fen 	一份	c=1 d=1 t=6335
+yi gao 	一搞	c=0 d=0.1 t=2895
+yi gao qi lai 	一搞起来	c=1 d=1 t=2896
+yi ge 	一个	c=47 d=1.45107 t=7415
+yi hou 	以后	c=3 d=1.20701 t=6013
+yi ji 	以及	c=7 d=1.00003 t=6905
+yi ji gong neng 	以及功能	c=2 d=1.00019 t=5136
+yi jia 	一家	c=1 d=1 t=6521
+yi jing 	已经	c=20 d=1.70157 t=7415
+yi li yi li 	一粒一粒	c=1 d=1 t=5934
+yi liang qian wan 	一两千万	c=1 d=1 t=5204
+yi ma gui yi ma 	一码归一码	c=1 d=1 t=5534
+yi nian 	一年	c=1 d=0.222017 t=7415
+yi qi 	一起	c=8 d=0.311923 t=7415
+yi qian 	以前	c=2 d=1.05813 t=3573
+yi qian wan 	一千万	c=1 d=1 t=5244
+yi quan 	一圈	c=2 d=1.75578 t=2932
+yi shuo 	一说	c=1 d=1 t=4889
+yi si 	意思	c=14 d=0.509156 t=7415
+yi tiao 	一条	c=1 d=1 t=4812
+yi wei 	以为	c=5 d=1.0726 t=7140
+yi xia 	一下	c=53 d=2.00091 t=7415
+yi xiao hui er 	一小会儿	c=1 d=1 t=7072
+yi xie 	一些	c=6 d=0.463013 t=7415
+yi yan nan jin 	一言难尽	c=1 d=1 t=4202
+yi yang 	一样	c=7 d=0.313486 t=7415
+yi you 	已有	c=7 d=3.00334 t=5268
+yi yue 	一月	c=1 d=1 t=7239
+yi zhi 	一直	c=10 d=1.14222 t=7139
+yi zhong 	一种	c=1 d=0.588605 t=7415
+yin ni 	印尼	c=1 d=1 t=2742
+yin ni 	隐匿	c=1 d=1 t=2741
+yin wei 	因为	c=9 d=0.645452 t=7415
+ying gai 	应该	c=32 d=3.46566 t=7415
+ying wen 	英文	c=1 d=1 t=2203
+ying xiang 	影响	c=1 d=1 t=5007
+ying ying 	硬硬	c=1 d=0.927743 t=7415
+ying ying ying 	嘤嘤嘤	c=1 d=0.726149 t=7415
+yong 	用	c=54 d=2.9411 t=7415
+yong guo 	用过	c=1 d=1 t=6518
+yong hu 	用户	c=6 d=1.19014 t=6970
+yong tu 	用途	c=1 d=1 t=1886
+you 	又	c=9 d=0.955997 t=7415
+you 	有	c=73 d=1.73457 t=7415
+you bu shao 	有不少	c=1 d=1 t=7081
+you bu shi 	又不是	c=1 d=1 t=7082
+you dian 	有点	c=3 d=0.084163 t=7415
+you dian fan 	有点烦	c=1 d=1 t=2889
+you dian xiang 	有点像	c=1 d=0.331211 t=7415
+you fa xian 	又发现	c=1 d=1 t=3211
+you guan 	有关	c=1 d=1 t=6757
+you guan xi 	有关系	c=1 d=1 t=2681
+you hua 	优化	c=1 d=0.25284 t=7415
+you jian 	邮件	c=6 d=1.00257 t=6668
+you mei you 	有没有	c=13 d=0.543351 t=7415
+you qi 	尤其	c=1 d=1 t=4796
+you qian 	有钱	c=1 d=1 t=1837
+you qu 	有趣	c=1 d=1 t=6829
+you ren 	有人	c=4 d=0.307279 t=7415
+you ren 	诱人	c=1 d=1 t=1941
+you xi er 	酉西儿	c=1 d=1 t=2891
+you xiang 	邮箱	c=11 d=1.00059 t=6902
+you xie 	有些	c=3 d=1 t=6983
+you yi nian 	有一年	c=1 d=1 t=5236
+you yi xie 	有一些	c=0 d=0.1 t=1997
+you yong 	有用	c=2 d=1 t=7105
+yu lan 	预览	c=1 d=0.293758 t=7415
+yu ming 	域名	c=2 d=1 t=5902
+yu shi 	于是	c=1 d=1 t=4623
+yuan 	远	c=1 d=1 t=6526
+yuan jiao 	圆角	c=2 d=0.710771 t=7415
+yuan lai 	原来	c=5 d=0.767206 t=7415
+yuan lai shi 	原来是	c=1 d=0.603506 t=7415
+yuan li 	原理	c=1 d=1 t=5744
+yuan sheng 	原生	c=1 d=0.436049 t=7415
+yue 	月	c=1 d=1 t=3590
+yun xu 	允许	c=2 d=1.87372 t=4235
+za 	咋	c=1 d=1 t=4990
+zai 	再	c=6 d=1.00004 t=5866
+zai 	在	c=71 d=2.52718 t=7415
+zai na bian 	在那边	c=1 d=1 t=7247
+zai shuo 	再说	c=1 d=1 t=2938
+zai xian 	在线	c=1 d=1 t=2745
+zao 	早	c=2 d=1.00012 t=7339
+zen me 	怎么	c=29 d=1.89662 t=7415
+zen me ban 	怎么办	c=5 d=1.00165 t=5103
+zen me hui shi 	怎么回事	c=1 d=1 t=2442
+zen me yang 	怎么样	c=12 d=1.63743 t=7415
+zha lu 	炸卤	c=2 d=1.88692 t=5927
+zhan 	站	c=0 d=0.1 t=6532
+zhan kai 	展开	c=1 d=1 t=5475
+zhan yong 	占用	c=1 d=1 t=5770
+zhang de hao kan 	长得好看	c=1 d=1 t=1440
+zhang hao 	账号	c=21 d=1.12746 t=7312
+zhang hao mi ma 	账号密码	c=1 d=1 t=4237
+zhang hu 	账户	c=1 d=1 t=4370
+zhang lang 	蟑螂	c=1 d=1 t=5341
+zhao 	找	c=8 d=0.798044 t=7415
+zhao 	招	c=2 d=1.00355 t=6973
+zhao bu dao ren 	找不到人	c=1 d=1 t=2897
+zhao dao 	找到	c=2 d=0.2334 t=7415
+zhao ta 	找他	c=1 d=1 t=3149
+zhe 	哲	c=0 d=0.1 t=6832
+zhe 	着	c=4 d=1.49778 t=6194
+zhe 	这	c=16 d=1.34031 t=6195
+zhe bian 	这边	c=4 d=1.00107 t=5070
+zhe bu shi 	这不是	c=1 d=1 t=6702
+zhe ci 	这次	c=1 d=1 t=6578
+zhe dian 	这点	c=2 d=1.0091 t=3758
+zhe er gen 	折耳根	c=1 d=1 t=6749
+zhe ge 	这个	c=167 d=4.4204 t=7415
+zhe ge ren 	这个人	c=1 d=1 t=6058
+zhe hang 	这行	c=1 d=1 t=4747
+zhe ji tian 	这几天	c=1 d=0.158817 t=7415
+zhe kou 	折扣	c=1 d=1 t=2647
+zhe li 	这里	c=8 d=1.02207 t=7354
+zhe lia 	这俩	c=1 d=1 t=5574
+zhe liang ge 	这两个	c=6 d=0.283654 t=7415
+zhe liang tian 	这两天	c=1 d=1 t=2287
+zhe me 	这么	c=7 d=0.101911 t=7415
+zhe me duo 	这么多	c=3 d=0.276651 t=7415
+zhe me hui shi 	这么回事	c=1 d=1 t=4508
+zhe me jiu 	这么久	c=2 d=0.946485 t=7415
+zhe me kuai 	这么快	c=1 d=1 t=2027
+zhe me zhuan qian 	这么赚钱	c=1 d=1 t=5198
+zhe me zuo 	这么做	c=2 d=1 t=6086
+zhe na shi 	这哪是	c=1 d=1 t=5425
+zhe pi 	这批	c=1 d=1 t=2368
+zhe shi 	这是	c=6 d=1 t=7107
+zhe shi hou 	这时候	c=1 d=0.600496 t=7415
+zhe shi sha 	这是啥	c=1 d=1 t=5060
+zhe tao 	这套	c=1 d=1 t=5628
+zhe teng 	折腾	c=1 d=1 t=4539
+zhe wan yi er 	这玩意儿	c=1 d=0.588605 t=7415
+zhe xie 	这些	c=16 d=1.76738 t=6908
+zhe yang 	这样	c=13 d=2.53402 t=7415
+zhe ye shi 	这也是	c=1 d=1 t=5536
+zhe yi bu 	这一步	c=1 d=1 t=4707
+zhe zhong 	这种	c=16 d=0.643369 t=7415
+zhen 	真	c=4 d=1.00422 t=6969
+zhen de 	真的	c=4 d=0.329559 t=7415
+zhen de shi 	真的是	c=1 d=0.29523 t=7415
+zhen duo 	真多	c=1 d=1 t=7115
+zhen hao 	真好	c=2 d=0.304221 t=7415
+zhen hao kan 	真好看	c=2 d=1 t=6706
+zhen mei hao 	真美好	c=1 d=0.729789 t=7415
+zhen shi 	真是	c=2 d=1 t=7133
+zhen xin 	真心	c=1 d=1 t=5614
+zheng ce 	政策	c=1 d=1 t=2916
+zheng chang 	正常	c=2 d=1 t=6179
+zheng ge 	整个	c=3 d=0.276651 t=7415
+zheng jing 	正经	c=1 d=1 t=6637
+zheng liu 	蒸馏	c=1 d=1 t=7342
+zheng ming 	证明	c=12 d=1.42153 t=3567
+zheng qu 	争取	c=1 d=0.489192 t=7415
+zheng que 	正确	c=1 d=1 t=5427
+zheng shi 	正事	c=1 d=1 t=5849
+zhi 	值	c=2 d=1.1549 t=3548
+zhi 	只	c=5 d=1.00003 t=3549
+zhi 	指	c=4 d=1.00039 t=6444
+zhi 	直	c=2 d=1.80252 t=3952
+zhi dao 	知道	c=9 d=0.450175 t=7415
+zhi de 	值得	c=1 d=0.156453 t=7415
+zhi ding 	指定	c=1 d=1 t=6317
+zhi hou 	之后	c=9 d=1.21656 t=5402
+zhi jie 	直接	c=17 d=1.85109 t=7232
+zhi jin 	至今	c=1 d=1 t=7313
+zhi lei 	之类	c=1 d=0.790571 t=7415
+zhi liang 	质量	c=1 d=1 t=6977
+zhi neng 	只能	c=2 d=1 t=4679
+zhi qian 	之前	c=9 d=0.890753 t=7415
+zhi shao 	至少	c=3 d=1.15631 t=6366
+zhi sheng 	只剩	c=1 d=1 t=3953
+zhi shi 	只是	c=4 d=1.07317 t=6514
+zhi yao 	只要	c=1 d=1 t=4377
+zhi yong 	只用	c=1 d=1 t=2699
+zhi you 	只有	c=6 d=1.60981 t=4986
+zhi yu 	至于	c=0 d=0.1 t=3611
+zhi yu o 	至于哦	c=1 d=1 t=3612
+zhong duan 	终端	c=1 d=1 t=2607
+zhong guo 	中国	c=1 d=1 t=7306
+zhong guo da lu 	中国大陆	c=1 d=1 t=1165
+zhong shan 	中山	c=3 d=1 t=7245
+zhong wen 	中文	c=1 d=1 t=2430
+zhong wu 	中午	c=1 d=1 t=1525
+zhong ying 	中英	c=1 d=0.511709 t=7415
+zhou mo 	周末	c=2 d=1.82696 t=7288
+zhu 	猪	c=1 d=1 t=5570
+zhu ce 	注册	c=23 d=1.0255 t=6903
+zhu du ji 	猪肚鸡	c=1 d=1 t=5958
+zhu ren 	主人	c=3 d=2.29361 t=4492
+zhu ti 	主题	c=2 d=0.965672 t=7415
+zhu yao 	主要	c=1 d=1 t=4545
+zhu yao shi 	主要是	c=1 d=0.496585 t=7415
+zhua 	抓	c=1 d=1 t=5836
+zhua dao 	抓到	c=1 d=1 t=1809
+zhuan 	赚	c=1 d=1 t=5242
+zhuan fa 	转发	c=1 d=1 t=5789
+zhuan qian 	赚钱	c=1 d=1.00003 t=6821
+zhuang 	装	c=1 d=1 t=6064
+zhuang hao 	装好	c=1 d=1 t=1402
+zhuang tai 	状态	c=3 d=1.00004 t=7126
+zhun bei 	准备	c=2 d=1.00104 t=4850
+zi 	字	c=1 d=0.913931 t=7415
+zi a 	字啊	c=1 d=1 t=1362
+zi dai 	自带	c=4 d=0.596873 t=7415
+zi ding yi 	自定义	c=1 d=1 t=7295
+zi dong 	自动	c=1 d=0.470011 t=7415
+zi dong hua 	自动化	c=1 d=1 t=5870
+zi ji 	自己	c=20 d=1.01593 t=7415
+zi ji jia 	自己家	c=1 d=1 t=5722
+zi su 	紫苏	c=0 d=0.1 t=4922
+zi su jiang 	紫苏酱	c=1 d=1 t=4923
+zi yuan 	资源	c=3 d=1.02472 t=6511
+zong jie 	总结	c=5 d=1.00001 t=6588
+zong zhi 	总之	c=1 d=1 t=1881
+zou 	走	c=2 d=1 t=6217
+zou fa 	走法	c=1 d=1 t=1797
+zou lu 	走路	c=1 d=1 t=7083
+zu dang 	阻挡	c=4 d=2.01209 t=4705
+zu gou 	足够	c=1 d=1 t=1832
+zu lan 	阻拦	c=1 d=1 t=3922
+zu zhi 	组织	c=1 d=1 t=6300
+zui 	最	c=1 d=1 t=2529
+zui ba 	嘴巴	c=1 d=1 t=5676
+zui duo 	最多	c=1 d=0.164474 t=7415
+zui gao 	最高	c=1 d=1 t=1029
+zui hao 	最好	c=3 d=1.41066 t=6862
+zui hao xiao 	最好笑	c=1 d=1 t=1082
+zui hou 	最后	c=4 d=0.135335 t=7415
+zui hou yi ci 	最后一次	c=1 d=0.217621 t=7415
+zui jin 	最近	c=2 d=0.499074 t=7415
+zui xin 	最新	c=1 d=1 t=1781
+zuo 	作	c=1 d=1 t=1348
+zuo 	做	c=50 d=0.263665 t=7415
+zuo ai 	做爱	c=2 d=1.63128 t=7264
+zuo dao 	做到	c=3 d=1.21654 t=5767
+zuo fa 	做法	c=2 d=1 t=4966
+zuo sha 	做啥	c=1 d=1 t=2949
+zuo si 	作死	c=1 d=1 t=4062
+zuo si 	做死	c=1 d=1 t=4061
+zuo tian 	昨天	c=1 d=0.571209 t=7415
+zuo yi xie 	做一些	c=1 d=1 t=1150
