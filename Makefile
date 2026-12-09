@@ -51,6 +51,7 @@ rime:
 	ln -sf $(CURDIR)/rime/default.custom.yaml ~/Library/Rime/default.custom.yaml
 	ln -sf $(CURDIR)/rime/rime_ice.custom.yaml ~/Library/Rime/rime_ice.custom.yaml
 	ln -sf $(CURDIR)/rime/squirrel.custom.yaml ~/Library/Rime/squirrel.custom.yaml
+	ln -sf $(CURDIR)/rime/my_phrase.txt ~/Library/Rime/my_phrase.txt
 	touch ~/Library/Rime/installation.yaml
 	grep -q '^sync_dir:' ~/Library/Rime/installation.yaml || printf "\nsync_dir: '$(CURDIR)/rime/sync'\n" >> ~/Library/Rime/installation.yaml
 	grep -q '^backup_config_files:' ~/Library/Rime/installation.yaml || printf '\nbackup_config_files: false\n' >> ~/Library/Rime/installation.yaml

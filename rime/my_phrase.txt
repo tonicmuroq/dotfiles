@@ -1,0 +1,9 @@
+# Rime table
+# coding: utf-8
+#@/db_name	my_phrase.txt
+#@/db_type	tabledb
+#
+# 词<Tab>编码<Tab>权重(可选)
+
+怎么	zm
+现在	xz
