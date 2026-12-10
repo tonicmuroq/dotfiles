@@ -1,3 +1,4 @@
+# vim: noexpandtab
 # Rime table
 # coding: utf-8
 #@/db_name	my_phrase.txt
@@ -7,4 +8,5 @@
 
 怎么	zm
 现在	xz
-不是    bus
+不是	bus
+还是	hais
